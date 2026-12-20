@@ -1,0 +1,16 @@
+# Craft detail: rejected figures and the incidents behind the rules
+
+Detail for `skills/anatomy/references/craft.md` sections 2, 5 and 10. Open this when a rule in the main document seems arbitrary, or when reviewing a figure against the faults reviewers actually rejected. The rules themselves are in `craft.md`; this file keeps only the incidents that produced them. Paths are relative to the package root (`~/workspace/custom-skills/paket-skill-kitabedah/`); `webgl.md` and `verify.md` are in `skills/anatomy/references/`.
+
+## Incidents
+
+- **Colour everywhere.** A blind-test bench painted its oil saturated orange in an otherwise grey figure, and its `--no-webgl` fallback oil was grey.
+- **Pipes through pipes.** On the first Raptor the owner zoomed in and found cables and lines passing through the main ducts and through each other, "which makes no sense". At 1× it looked fine.
+- **Textures that stop, curved.** On the same close-up, rows of bolt dots on the chamber stopped dead in the middle of the surface, and the bell and throat were shaded as a staircase of flat tone blocks. Both read as broken; the owner's words: if a texture has to end, "we'd rather fade them out at the end than an instant stop".
+- **Shaders that pop or are cut.** The first Raptor plume changed colour instantly between its phases, "as if cut out", and a glow ended in a straight line at the canvas edge.
+- **Textures that stop, flat.** The same fault came back on a later figure's boxes, where no curved-surface rule reached it: a tank's weld seam inset 6 units from each rounded corner, a manifold face line inset 4, a row of faint ticks floating on a bare bedplate with no ruler under them, cooling ribs that stopped 2 units short of the seam arcs at both ends, and a hose braid drawn as a dashed stroke down the centreline that ended in two straight hard edges along the hose and broke at every chunk joint.
+- **Stand-in shapes.** To quiet the audit a builder recorded a 0.45-thick disc at the tip of each of five overlapping rod copies, and a sliver for a second rod that was drawn sunk into its cylinder head. The audit passed and said nothing about either rod, and the lit rod's outline was notched every 12 units while it moved.
+- **Dark-theme glows pasted on white.** The owner made light the shipping theme for every site figure, and seven shader figures built on a dark plate had to be converted. Taking a dark glow and darkening it gave "red ink smoke" (the Raptor's light plume), flames drawn as outlines, sparks that looked like dirt, salmon-coloured cooling glass, grey fades and cavities that got heavier as the fire went out.
+- **Fixing one close-up by eye.** The Raptor's hand-set painter's keys looked right at 1× and had 323 depth-order problems.
+- **A clip cut is an edge** (`craft.md`, section 5). On the plasma cutter, a cable-chain run's clip section reached past the joint: its top face and slot bars were drawn 26 units into the loop's hollow and ended on a vertical cut with no stroke, a line stopping in mid-air. Re-ordering the painter's keys wouldn't have fixed it: the loop link's end face really is behind the run.
+- **Displayed text that doesn't fit** (`craft.md`, section 10). A blind-test flow meter set 5.6 px digits in a 12.8 × 8 window, so the leading digit crossed the window's left border and the digit tops ran into the unit label.

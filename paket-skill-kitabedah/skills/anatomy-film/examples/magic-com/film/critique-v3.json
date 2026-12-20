@@ -1,0 +1,57 @@
+{
+ "audio_notes": "Voiceover jernih dan renyah dengan mixing vokal prima. Namun BGM/music bed hampir tidak ada sehingga terasa terlalu sepi di sela kalimat, dan sound design mekanis (terutama hentakan pegas dan klik pemutus) masih terlalu pelan dan kurang bass/punch.",
+ "clarity_issues": [
+  "Di 00:26 istilah 'ferit' dan 'Titik Curie' muncul agak mendadak tanpa analogi visual sehari-hari (misal teks/sebutan lempeng logam pengunci magnet).",
+  "Transisi suhu 100 °C ke 103 °C (00:23-00:26) butuh penegasan visual bahwa lonjakan suhu hanya terjadi SETELAH air benar-benar kering/habis diserap nasi."
+ ],
+ "climax_notes": "Di 00:32-00:35 saat magnet lepas, kamera justru melakukan cut/zoom out ke tampilan mekanisme medium alih-alih menahan macro punch-in. Tidak ada camera shake/hentakan visual saat 'KLIK!', dan sound effect klik terdengar seperti klik mouse/saklar ringan, bukan hentakan mekanik pegas baja yang kokoh.",
+ "dead_moments": [
+  "00:02-00:07: Pengantar 'Magic com biasa nggak punya timer... Kok bisa? Kita bedah' terlalu lambat dan statis sebelum masuk ke inti mesin.",
+  "00:20-00:24: Visual air mendidih di 100.6 °C tertahan sekitar 4 detik tanpa aksi gerak mekanis baru.",
+  "00:37-00:39: Outro menampilkan rice cooker statis dengan kartu pertanyaan 'Mau dibedah apa lagi?' yang memicu drop-off sebelum loop."
+ ],
+ "ending_loop_notes": "Loop belum seamless. Video ditutup dengan kalimat tuntas 'Itu fisika.' diikuti jeda hening dan kartu CTA. Aliran kalimat tidak menyambung secara gramatikal maupun intonasi ke hook pembuka 'Kamu pasti kenal bunyi ini'.",
+ "fixed_from_last_time": [
+  {
+   "addressed": false,
+   "change": "Replace 00:00-00:03 with real-life tactile footage: macro shot of a thumb pressing a real rice cooker switch with steaming hot rice and punchy text: 'Nasi matang TANPA timer & TANPA komputer?!'.",
+   "note": "Belum diubah. Masih 100% animasi CAD 3D dengan latar belakang putih. Belum ada rekaman live-action jempol menekan tuas magic com nyata dengan kepulan uap nasi. Teks juga masih tertulis 'chip' bukan 'komputer'."
+  },
+  {
+   "addressed": false,
+   "change": "Cut the 00:02-00:07 rewind countdown and condense total video runtime from 42s down to a tight 30-33s.",
+   "note": "Sebagian. Countdown rewind memang sudah dihapus, tetapi durasi video masih ~40 detik, belum dipadatkan ke target ketat 30-33 detik."
+  },
+  {
+   "addressed": false,
+   "change": "Explode the 00:35 climax: add camera shake, sudden macro punch-in, thermal orange glow on the sensor, and heavy metallic snap sound design.",
+   "note": "Sebagian. Warna oranye/glow termal pada ferit dan teks 'KLIK!' sudah ada, tetapi belum ada camera shake, kamera malah zoom out saat lepas, dan SFX klik masih terlalu tipis."
+  },
+  {
+   "addressed": true,
+   "change": "Raise subtitles 150px into the vertical safe zone and add semi-transparent dark pill backdrops behind words for maximum legibility.",
+   "note": "Sudah diterapkan dengan sangat baik. Subtitle berada di vertical safe zone yang aman dari interface TikTok/Reels, lengkap dengan dark pill backdrop semi-transparan dan word highlighting kuning yang tajam."
+  },
+  {
+   "addressed": false,
+   "change": "Create a seamless infinite loop: edit the outro so the narrator's last line ('Itu fisika...') grammatically flows straight into the opening hook.",
+   "note": "Belum diubah. Narasi berhenti di 'Itu fisika.' diikuti jeda hening CTA, tidak tersambung secara gramatikal ke kalimat pembuka 'Kamu pasti kenal bunyi ini'."
+  }
+ ],
+ "flow_notes": "Gaya bahasa narasi sangat natural, santai, dan khas konten edukasi populer Indonesia ('nggak punya chip', 'suhunya mentok di sekitar 100 derajat', 'nempel ke ferit', 'Kita bedah'). Terasa otentik dan tidak kaku seperti hasil translasi.",
+ "hook_notes": "Visual detik 00:00-00:02 langsung menyajikan animasi CAD terpotong dan diagram suhu di latar putih. Meski ada sound effect klik dan pertanyaan menarik, visual animasi teknis di 2 detik awal kurang memiliki daya tarik visual nyata (thumb-stopping friction) bagi audiens kasual TikTok/Reels dibanding melihat magic com fisik asli di dapur.",
+ "hook_score": 5,
+ "legibility": "Sangat baik. Subtitle memiliki kontras tinggi dengan latar pill hitam semi-transparan, penempatan di atas batas UI bawah platform, font sans-serif tebal, serta indikator teks header atas dan grafik termal terbaca sangat jelas di layar smartphone 1080x1920.",
+ "narrator_notes": "Karakter vokal, pitch, artikulasi, akustik mikrofon, dan level energi narator terdengar 100% konsisten dan seragam dari detik pertama sampai detik terakhir.",
+ "narrator_uniform": true,
+ "overall_score": 7,
+ "pace": "slightly slow",
+ "top_changes": [
+  "Ganti 00:00-00:02 dengan footage live-action nyata: macro shot jempol menekan tuas rice cooker asli beruap panas agar penonton langsung relate dan berhenti scrolling.",
+  "Pangkas jeda hening antar kalimat dan percepat tempo narasi (1.08x - 1.1x) untuk memadatkan total durasi dari ~40 detik ke 30-32 detik.",
+  "Tingkatkan hentakan klimaks (00:32-00:35): pertahankan macro zoom pada ferit, beri camera shake / micro-impact saat lepas, dan gunakan layer SFX benturan logam berat (heavy metallic snap + spring thud).",
+  "Rancang audio loop tak terbatas: hilangkan kartu jeda CTA di akhir, sambungkan kalimat penutup langsung ke kalimat pembuka tanpa jeda hening.",
+  "Tambahkan BGM lo-fi/synth dinamis bertempo pas dan angkat volume sound design mekanis (air mendidih, tarikan per, klik pemutus) agar audio terasa berisi."
+ ],
+ "virality_estimate": "25.000 - 75.000 views pada versi saat ini (bagus untuk niche sains, namun drop-off 2 detik awal tinggi). Jika hook memakai live-action dan durasi dipadatkan ke ~30 detik dengan klimaks bertenaga, potensinya 500.000 - 1.500.000+ views."
+}

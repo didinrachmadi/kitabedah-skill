@@ -1,0 +1,20 @@
+/* Film-only looks for the MCB. Focus ("this part, now") tints a part yellow like the caption highlight;
+   the bimetal keeps its own colours and glow and gets a heavier outline instead. */
+.film .mb-svg [data-on]:not([data-part="bimetal"]):not([data-part="spring"]) .iso-shade[data-shade="0"]{fill:#e6c54a}
+.film .mb-svg [data-on]:not([data-part="bimetal"]):not([data-part="spring"]) .iso-shade[data-shade="1"]{fill:#efd15c}
+.film .mb-svg [data-on]:not([data-part="bimetal"]):not([data-part="spring"]) .iso-shade[data-shade="2"]{fill:#f6db74}
+.film .mb-svg [data-on]:not([data-part="bimetal"]):not([data-part="spring"]) .iso-shade[data-shade="3"]{fill:#fbe48a}
+.film .mb-svg [data-on]:not([data-part="bimetal"]):not([data-part="spring"]) .iso-top{fill:#fff1bd}
+.film .mb-svg [data-on]:not([data-part="bimetal"]) .iso-line{stroke:#141414}
+.film.iso-plate .mb-svg [data-part="bimetal"][data-on] .iso-edge{stroke:#141414;stroke-width:1.7px}
+.film.iso-plate .mb-svg [data-part="spring"][data-on] .mb-spring{stroke:#f08a24;stroke-width:2.1px}
+/* A short circuit floods the conductor. */
+.film .mb-flow[data-flood="1"] .flow-glow{stroke-width:13px;stroke-opacity:.32}
+.film .mb-flow[data-flood="1"] .flow-dash{stroke-width:3.4px}
+/* Lights out: a torch-like pool on the breaker, the rest of the room near black. */
+.film-dark{background:radial-gradient(ellipse 60% 38% at 50% 46%,#05060a5e 0,#05060ac4 58%,#05060af5 100%)}
+/* The current reads at full-object zoom too. */
+.film .mb-flow .flow-glow{stroke-width:8px;stroke-opacity:.2}
+.film .mb-flow .flow-dash{stroke-width:3px;stroke-dasharray:4 6}
+/* Units keep their case (ms, not MS). */
+.film [data-clock]{text-transform:none}

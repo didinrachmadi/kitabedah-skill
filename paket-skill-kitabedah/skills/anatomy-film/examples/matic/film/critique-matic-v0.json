@@ -1,0 +1,30 @@
+{
+ "audio_notes": "Clean, crisp, studio-quality VO with balanced EQ and zero room reflection. Sound effects (clicks, whooshes, clutch bite) are well-timed. Could be elevated by layering authentic Honda BeAT CVT belt whine/exhaust sound instead of generic synth risers.",
+ "clarity_issues": [
+  "00:11: Callout label '<- MANGKOK' sits directly under TikTok/Reels right-side action buttons (Like/Comment/Share).",
+  "00:17: Narration states 'enam roller' (6 rollers) but the 2D/3D cutaway only shows 3, creating unnecessary nitpicky comment friction.",
+  "00:29-00:31: Rear pulley spring ('PER CVT') is labeled on-screen but the voiceover skips explaining that the belt's tension forces the spring to compress, leaving the physics half-explained.",
+  "00:32-00:40: Omits mentioning the fixed final reduction gears (girboks roda belakang), which slightly weakens the video's core premise of 'never shifts gears' vs 'has no gears'."
+ ],
+ "climax_notes": "00:31 - 00:39: The simultaneous pulley ratio shift (2.52 -> 0.82) tied directly to the scooter's distinctive engine drone ('suara mesin nahan tapi motor nambah kencang') delivers an exceptional, satisfying 'Aha!' moment for any matic rider.",
+ "dead_moments": [
+  "00:15 - 00:17: Minor visual lull during the camera pan back from the rear clutch to the front variator, though bridged by the rhetorical question 'Terus, giginya mana?'."
+ ],
+ "ending_loop_notes": "00:40 - 00:41: Seamless grammatical loop. The narration cuts mid-phrase on 'tiap...', looping back into 'Lampu ijo, gas pol... ngeeeng!' to form 'Giginya pindah sendiri, tiap lampu ijo, gas pol...'. Excellent retention hack.",
+ "flow_notes": "Progression is exceptionally logical and natural: relatable real-world symptom -> idle clutch disengagement -> centrifugal roller actuation -> pulley diameter shifting -> ratio transformation -> acoustic explanation -> seamless loop.",
+ "hook_notes": "00:00 - 00:02: Punchy, relatable scenario ('Lampu ijo, gas pol... NGEEENG!') coupled with a dynamic RPM rev counter (1.700 to 5.490 rpm) and rolling tire. Hooks Indonesian daily commuters immediately.",
+ "hook_score": 8,
+ "legibility": "Headers and bottom subtitle pill are clean, bold, and high contrast. However, right-hand labels (notably '<- MANGKOK' at 00:11) penetrate the TikTok/Reels right-edge interface safe zone.",
+ "narrator_notes": "Strictly ONE uniform narrator throughout. Pitch, vocal energy, studio mic profile, pacing, and delivery are 100% consistent across all cuts without model drift or disjointed audio splices.",
+ "narrator_uniform": true,
+ "overall_score": 8,
+ "pace": "just right",
+ "top_changes": [
+  "1. Fix Right-Side Safe Zone: Move right-aligned callouts (especially '<- MANGKOK' at 00:11) away from the right margin to avoid being covered by TikTok/Reels Like/Comment/Share icons.",
+  "2. Real Honda BeAT Sound Design: Layer authentic Honda BeAT CVT drone/exhaust audio during 00:01-00:03 and 00:36-00:39 for instant acoustic recognition.",
+  "3. Clarify 6 Rollers Visual: Add a ghosted circular overlay or quick top-down pulse at 00:17 showing all 6 rollers so viewers understand why only 3 are visible in the cross-section.",
+  "4. Explain the Per CVT in VO: Explicitly mention in narration at 00:29-00:31 that the belt overpowers the rear spring ('ngelawan per CVT') to complete the mechanical cause-and-effect.",
+  "5. Punchier Visual Hook: In the first 2 seconds, display a crossed-out manual foot gear shifter icon next to the Honda BeAT silhouette to instantly crystallize the question before second 2."
+ ],
+ "virality_estimate": "350K - 850K views baseline; viral ceiling of 1.5M - 3M+ on Indonesian TikTok/Reels given the massive Honda BeAT commuter demographic."
+}

@@ -1,0 +1,57 @@
+{
+ "audio_notes": "Audio mix is clean with crisp studio-quality voiceover, punchy engine rev SFX ('ngeeeng'), and clear mechanical snap SFX when the clutch engages ('GIGIT!'). Balanced loudness with no clipping. Could be elevated by adding contrasting engine pitch audio (manual stepped shift vs matic flat drone) during the climax.",
+ "clarity_issues": [
+  "VO at 00:29-00:31 misses explaining why the rear pulley opens: viewers may think the belt stretches unless the rear spring ('ngelawan per CVT') is explicitly narrated.",
+  "At 00:32-00:35, live ratio telemetry (e.g. 'rasio 1,10 : 1') is faint gray and small, making the gradual ratio change easy to overlook on mobile screens.",
+  "CAD cutaway in first 2 seconds is mechanically clear but lacks relatable real-world context for casual non-technical riders."
+ ],
+ "climax_notes": "At 00:36-00:39, explaining why the engine note holds steady ('suara mesinnya nahan, tapi motornya terus nambah kenceng') is an excellent sensory 'aha!' moment that every matic rider immediately recognizes. Strongly connects CVT physics to real-world riding feel.",
+ "dead_moments": [
+  "00:04-00:06: Slight visual lull during the transition from the hook question to the idle state at the red light.",
+  "00:34-00:36: Minor pacing pause while the belt continues spinning between ratio explanation and the full-throttle climax statement."
+ ],
+ "ending_loop_notes": "At 00:40 the video ends on 'Giginya pindah sendiri, tiap kali…' which loops seamlessly into 00:00 'Lampu ijo, gas pol… ngeeeng!'. Both grammatically and mechanically, the continuous loop works smoothly for TikTok and Reels replay algorithms.",
+ "fixed_from_last_time": [
+  {
+   "addressed": false,
+   "change": "Add crossed-out foot gear shifter icon & Honda BeAT silhouette in first 2s hook (00:00-00:02)",
+   "note": "Not addressed. The video still opens immediately with an internal mechanical cutaway of the front pulley without a BeAT silhouette or crossed-out shifter graphic."
+  },
+  {
+   "addressed": true,
+   "change": "Fix left margin text clipping on callouts at 00:11 ('MANGKOK') and 00:30 ('PER CVT TERTEKAN')",
+   "note": "Addressed. Both callouts at 00:11 ('MANGKOK') and 00:30 ('PER CVT TERTEKAN') are completely inside frame bounds with safe margins. (Note: A new clipping issue appears at 00:26 on 'LI DEPAN')."
+  },
+  {
+   "addressed": false,
+   "change": "Update VO script at 00:29-00:31 to explicitly mention 'ngelawan per CVT' for mechanical clarity",
+   "note": "Not addressed. The VO script only says 'jadi di belakang, belt-nya turun' and leaves out 'ngelawan per CVT', relying solely on an on-screen callout label."
+  },
+  {
+   "addressed": true,
+   "change": "Trim pacing lag at 00:10 (idle pause) and 00:17 ('Di siiii-niiii' vocal drawl) by ~1 second",
+   "note": "Addressed. The pause at 00:10 is now tight and the delivery of 'Di sini' at 00:17 is snappy and brisk."
+  },
+  {
+   "addressed": true,
+   "change": "Raise bottom subtitle pills by 40-50px to clear TikTok/Instagram Reels bottom UI overlays",
+   "note": "Addressed. Subtitle pills are positioned comfortably high in the lower-third, safely clear of TikTok/Reels caption and audio UI overlays."
+  }
+ ],
+ "flow_notes": "Narrative flow is natural and logically structured: starts with everyday traffic light scenario -> idle clutch disconnect -> centrifugal clutch grip -> roller expansion -> belt diameter shifting -> engine sound mystery solved -> infinite loop back to the start.",
+ "hook_notes": "Title 'Kok motor matic nggak pernah oper gigi?' and VO 'Lampu ijo, gas pol, ngeeeng!' are punchy and highly relatable for Indonesian viewers. However, starting directly with an abstract internal variator cutaway instead of an identifiable scooter or rider visual reduces instant scroll-stopping recognition.",
+ "hook_score": 7,
+ "legibility": "Subtitle pills and main titles have high contrast and readability. Safe margins are mostly respected, but at 00:26 the callout pill on the left is clipped ('LI DEPAN ->' instead of 'PULI DEPAN ->'). Also, the live ratio readout beside the RPM gauge is too faint.",
+ "narrator_notes": "Consistent single narrator throughout. Pitch, timbre, energy, mic presence, and pronunciation are completely uniform from 00:00 to 00:41. High quality studio Indonesian voice delivery.",
+ "narrator_uniform": true,
+ "overall_score": 8,
+ "pace": "just right",
+ "top_changes": [
+  "Add Honda BeAT silhouette & crossed-out foot shifter icon at 00:00-00:02 to anchor visual context before showing internal gears.",
+  "Fix left margin callout clipping at 00:26 ('LI DEPAN ->' should be 'PULI DEPAN ->').",
+  "Update voiceover at 00:29-00:31 to say 'ngelawan per CVT' so ordinary viewers understand why the rear belt sinks rather than stretches.",
+  "Boost font weight and contrast of the live ratio display at 00:32-00:34 (e.g. bold badge for 2.52:1 -> 0.82:1) so it stands out on mobile screens.",
+  "Add audio soundbite contrast at 00:36-00:38 comparing manual stepped revs ('ngeeng-cetek-ngeeng') to matic's continuous monotone rev ('ngeeeeeeeeng')."
+ ],
+ "virality_estimate": "350K - 750K views on Indonesian TikTok / Instagram Reels (with potential to surpass 1M due to universal relatability of Honda BeAT / matic scooters and strong loop retention)."
+}

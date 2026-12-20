@@ -1,0 +1,83 @@
+{
+  "title": "Kenapa listrik jeglek kalau banyak alat nyala?",
+  "topic": "The MCB in a PLN meter box is PLN's 4 A current limiter (type CL per SPLN 108) for a 900 VA house, and the whole house current passes it. Magic com 400 W + setrika 350 W + dispenser 350 W on top of 150 W of lights and TV = 1250 W, 1250 W / 220 V = 5.7 A, past the 4 A limit. That current heats the bimetal strip, two bonded metals that bend when hot; a few minutes later it bends far enough to push the trip bar: the latch lets go, a spring snaps the contacts open (jeglek) and the arc is killed in the arc chute's steel plates. In a short circuit (hundreds of amps) there is no waiting: the coil's plunger knocks the contacts open in about half a millisecond and the arc is out within a few milliseconds. A trip does not mean the MCB is broken: it is doing its job.",
+  "voice": "Sadachbia",
+  "narrator": "One consistent narrator for the whole script: a fired-up young Indonesian guy explaining science on TikTok, fast and punchy, casual Jakarta tone, playful and curious, with a big hit on every 'jeglek!'. Keep exactly the same voice, pitch, energy and mic distance from the first line to the last. Short, snappy pauses between sentences.",
+  "vocabulary": [
+    "MCB",
+    "bimetal",
+    "jeglek",
+    "korsleting"
+  ],
+  "aliases": {
+    "em-ce-be": "MCB",
+    "em ce be": "MCB",
+    "ve-a": "VA",
+    "ve a": "VA",
+    "ampere": "A",
+    "watt": "W",
+    "volt": "V"
+  },
+  "pauseMarkup": {
+    "... jeglek!": " <short pause> jeglek!"
+  },
+  "pauses": {
+    "sentence": 0.27,
+    "comma": 0.17,
+    "inner": 0.1,
+    "before": {
+      "jeglek": 0.3
+    },
+    "after": {
+      "bisa": 0.12,
+      "nunggu": 0.12,
+      "milidetik": 0.12
+    },
+    "hold": {
+      "korsleting": 0.45,
+      "korslet": 0.45
+    }
+  },
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Magic com, setrika, dispenser nyala bareng... jeglek!",
+      "caption": "Magic com, setrika, dispenser nyala bareng… jeglek!"
+    },
+    {
+      "id": "b1",
+      "tts": "Kok bisa? Kita bedah em-ce-be di meteran PLN.",
+      "caption": "Kok bisa? Kita bedah MCB di meteran PLN."
+    },
+    {
+      "id": "b2",
+      "tts": "Rumah sembilan ratus ve-a dapat em-ce-be empat ampere. Semua arus rumahmu lewat sini.",
+      "caption": "Rumah 900 VA dapat MCB 4 A. Semua arus rumahmu lewat sini."
+    },
+    {
+      "id": "b3",
+      "tts": "Ini bimetal: dua logam yang direkatkan. Kalau panas, satu sisi memuai lebih banyak, jadi bilahnya melengkung.",
+      "caption": "Ini bimetal: dua logam yang direkatkan. Kalau panas, satu sisi memuai lebih banyak, jadi bilahnya melengkung."
+    },
+    {
+      "id": "b4",
+      "tts": "Tiga alat tadi totalnya seribu dua ratus lima puluh watt. Dibagi dua ratus dua puluh volt: hampir enam ampere. Lewat batas!",
+      "caption": "Tiga alat tadi totalnya 1250 W. Dibagi 220 V: hampir 6 A. Lewat batas!"
+    },
+    {
+      "id": "b5",
+      "tts": "Bimetal makin panas, makin melengkung, dan beberapa menit kemudian mendorong tuas pemicu... jeglek! Pegas membuka kontak, apinya dipadamkan di sini.",
+      "caption": "Bimetal makin panas, makin melengkung, dan beberapa menit kemudian mendorong tuas pemicu… jeglek! Pegas membuka kontak, apinya dipadamkan di sini."
+    },
+    {
+      "id": "b6",
+      "tts": "Kalau korsleting, nggak pakai nunggu: kumparan ini langsung menyentak kontak dalam hitungan milidetik.",
+      "caption": "Kalau korsleting, nggak pakai nunggu: kumparan ini langsung menyentak kontak dalam hitungan milidetik."
+    },
+    {
+      "id": "b7",
+      "tts": "Jadi em-ce-be jeglek itu bukan rusak. Justru dia lagi kerja, tiap kali...",
+      "caption": "Jadi MCB jeglek itu bukan rusak. Justru dia lagi kerja, tiap kali…"
+    }
+  ]
+}

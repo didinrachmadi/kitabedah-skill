@@ -1,0 +1,97 @@
+.iso{
+  --mc-dark-0:#9c9ca0;--mc-dark-1:#a9a9ad;--mc-dark-2:#b6b6b9;--mc-dark-3:#c3c3c6;
+  --mc-cav-0:#d1d1ce;--mc-cav-1:#d8d8d5;--mc-cav-2:#dededb;--mc-cav-3:#e4e4e1;--mc-cav-top:#e7e7e4;
+  --mc-coat-0:#b3b3b4;--mc-coat-1:#bbbbbc;--mc-coat-2:#c4c4c5;--mc-coat-3:#cdcdce;
+  --mc-water:#cfe0ea;--mc-water-top:#dbe8ef;--mc-water-line:#7f9db0;
+  --mc-rice:#ffffff;--mc-rice-line:#a9a9ad;--mc-rice-top:#f6f5ef;
+  --mc-heat:#f0452b;--mc-silver:#ececec;--mc-clear:#f7f7f4;--mc-steam:#9eabb3;
+  --mc-cook:var(--anatomy-red);--mc-warm:var(--anatomy-green);
+}
+.iso[data-theme="dark"],.iso:not([data-theme="light"]){
+  --mc-dark-0:#0a0a0a;--mc-dark-1:#0d0d0d;--mc-dark-2:#101010;--mc-dark-3:#141414;
+  --mc-cav-0:#080808;--mc-cav-1:#0a0a0a;--mc-cav-2:#0c0c0c;--mc-cav-3:#0e0e0e;--mc-cav-top:#111111;
+  --mc-coat-0:#060606;--mc-coat-1:#080808;--mc-coat-2:#0a0a0a;--mc-coat-3:#0c0c0c;
+  --mc-water:#16202a;--mc-water-top:#1a2631;--mc-water-line:#4f6b80;
+  --mc-rice:#262626;--mc-rice-line:#6a6a6a;--mc-rice-top:#1f1f1d;
+  --mc-heat:#ff5a3c;--mc-silver:#5a5a5a;--mc-clear:#1a1a1a;--mc-steam:#5f6b72;
+}
+.iso[data-theme="light"]{
+  --mc-dark-0:#9c9ca0;--mc-dark-1:#a9a9ad;--mc-dark-2:#b6b6b9;--mc-dark-3:#c3c3c6;
+  --mc-cav-0:#d1d1ce;--mc-cav-1:#d8d8d5;--mc-cav-2:#dededb;--mc-cav-3:#e4e4e1;--mc-cav-top:#e7e7e4;
+  --mc-coat-0:#b3b3b4;--mc-coat-1:#bbbbbc;--mc-coat-2:#c4c4c5;--mc-coat-3:#cdcdce;
+  --mc-water:#cfe0ea;--mc-water-top:#dbe8ef;--mc-water-line:#7f9db0;
+  --mc-rice:#ffffff;--mc-rice-line:#a9a9ad;--mc-rice-top:#f6f5ef;
+  --mc-heat:#f0452b;--mc-silver:#ececec;--mc-clear:#f7f7f4;--mc-steam:#9eabb3;
+}
+.mc-svg ellipse,.mc-svg rect{vector-effect:non-scaling-stroke}
+.mc-cut{stroke:none}
+.mc-cut[data-shade="0"]{fill:var(--anatomy-shade-0)}
+.mc-cut[data-shade="1"]{fill:var(--anatomy-shade-1)}
+.mc-cut[data-shade="2"]{fill:var(--anatomy-shade-2)}
+.mc-cut[data-shade="3"]{fill:var(--anatomy-shade-3)}
+.mc-cut[data-shade="4"]{fill:var(--anatomy-top)}
+.mc-cut[data-m="dark"][data-shade="0"]{fill:var(--mc-dark-0)}
+.mc-cut[data-m="dark"][data-shade="1"]{fill:var(--mc-dark-1)}
+.mc-cut[data-m="dark"][data-shade="2"]{fill:var(--mc-dark-2)}
+.mc-cut[data-m="dark"][data-shade="3"],.mc-cut[data-m="dark"][data-shade="4"]{fill:var(--mc-dark-3)}
+.mc-cut[data-m="brass"]{fill:var(--anatomy-shade-1)}
+.mc-cut[data-m="cav"]{fill:var(--mc-cav-1)}
+.mc-cut[data-m="clear"]{fill:var(--mc-clear)}
+.mc-cav,.mc-coat{stroke:none}
+.mc-cav[data-shade="0"]{fill:var(--mc-cav-0)}
+.mc-cav[data-shade="1"]{fill:var(--mc-cav-1)}
+.mc-cav[data-shade="2"]{fill:var(--mc-cav-2)}
+.mc-cav[data-shade="3"]{fill:var(--mc-cav-3)}
+.mc-cav[data-shade="4"]{fill:var(--mc-cav-top)}
+.mc-coat[data-shade="0"]{fill:var(--mc-coat-0)}
+.mc-coat[data-shade="1"]{fill:var(--mc-coat-1)}
+.mc-coat[data-shade="2"]{fill:var(--mc-coat-2)}
+.mc-coat[data-shade="3"],.mc-coat[data-shade="4"]{fill:var(--mc-coat-3)}
+.mc-cavtop{fill:var(--mc-cav-top);stroke:none}
+.mc-heat{fill:var(--mc-heat);opacity:0;stroke:none;mix-blend-mode:multiply}
+.mc-core{fill:var(--mc-dark-0);stroke:none}
+.mc-dot{fill:var(--anatomy-hi);stroke:none}
+.mc-contact{fill:var(--mc-silver);stroke:var(--anatomy-mid);stroke-width:var(--anatomy-weight)}
+.mc-water{fill:var(--mc-water);stroke:none;opacity:.58;mix-blend-mode:multiply}
+.mc-rice-bed{fill:var(--mc-rice-top);stroke:none}
+.mc-water-top{fill:var(--mc-water-top);stroke:none;opacity:.86}
+.mc-waterline{stroke:var(--mc-water-line)}
+.mc-grain{fill:var(--mc-rice);stroke:var(--mc-rice-line);stroke-width:.4px}
+.mc-rice-top{fill:var(--mc-rice-top);stroke:none}
+.mc-bubble{fill:var(--mc-water-top);stroke:var(--mc-water-line);stroke-width:.45px}
+.mc-ripple{fill:none;stroke:var(--mc-water-line);stroke-width:.45px}
+.mc-lamp{opacity:0;stroke:none}
+.mc-lamp[data-glow="cook"]{fill:var(--mc-cook)}
+.mc-lamp[data-glow="warm"]{fill:var(--mc-warm)}
+.mc-led{fill:var(--mc-dark-1);stroke:none}
+.mc-lens{stroke:none;fill-opacity:.12}
+.mc-lens[data-lens="cook"]{fill:var(--mc-cook)}
+.mc-lens[data-lens="warm"]{fill:var(--mc-warm)}
+.mc-label{fill:var(--anatomy-top);stroke:none}
+.mc-ferrite{--anatomy-shade-0:var(--mc-dark-0);--anatomy-shade-1:var(--mc-dark-1);--anatomy-shade-2:var(--mc-dark-2);--anatomy-shade-3:var(--mc-dark-3);--anatomy-top:var(--mc-dark-3)}
+.mc-steam path{fill:none;stroke:var(--mc-steam);stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.mc-svg [data-on] .iso-line,.mc-svg [data-on].iso-line{stroke:var(--anatomy-lit)}
+.mc-svg [data-on] .mc-cut{fill:var(--anatomy-lit-top)}
+.mc-svg [data-on] .iso-shade{fill:var(--anatomy-lit-shade)}
+.mc-svg [data-on] .iso-top{fill:var(--anatomy-lit-top)}
+.mc-stage{cursor:pointer;touch-action:pan-y}
+.mc-stage:focus-visible{outline:1px solid var(--anatomy-muted);outline-offset:6px}
+.mc-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.iso{--cut-alu:#d5d5d2;--cut-steel:#c3c3c0;--cut-plastic:#e4e4e1;--cut-tone:0px}
+.iso[data-theme="light"] .mc-plane[data-plane="x"]{--cut-alu:#cfcfcc;--cut-steel:#bdbdba;--cut-plastic:#dfdfdc}
+.iso[data-theme="light"] .mc-plane[data-plane="y"]{--cut-alu:#dadad7;--cut-steel:#c9c9c6;--cut-plastic:#e9e9e6}
+.iso:not([data-theme="light"]) .mc-plane[data-plane="x"]{--cut-alu:#232323;--cut-steel:#1c1c1c;--cut-plastic:#2a2a2a}
+.iso:not([data-theme="light"]) .mc-plane[data-plane="y"]{--cut-alu:#2b2b2b;--cut-steel:#232323;--cut-plastic:#313131}
+.mc-plane .mc-cut[data-m="metal"]{fill:var(--cut-alu)}
+.mc-plane .mc-cut[data-m="steel"]{fill:var(--cut-steel)}
+.mc-plane .mc-cut[data-m="plastic"]{fill:var(--cut-plastic)}
+.mc-mark{fill:none;stroke:var(--mc-coat-0);stroke-width:var(--anatomy-weight)}
+.mc-mark[data-major]{stroke:#9a9a9c}
+
+.mc-hot{fill:#ff6a1f;stroke:none;opacity:calc(var(--hot,0) * .55);mix-blend-mode:multiply;pointer-events:none}
+.iso:not([data-theme="light"]) .mc-hot{mix-blend-mode:screen;opacity:calc(var(--hot,0) * .45)}
+.mc-field path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.mc-field .mc-field-line{stroke:#2f5fe8;stroke-width:2.1px;stroke-dasharray:1.1 .8}
+.mc-field .mc-field-glow{stroke:#3f6ff0;stroke-width:7px;stroke-opacity:.17}
+.iso:not([data-theme="light"]) .mc-field .mc-field-line,.iso:not([data-theme="light"]) .mc-field .mc-field-glow{stroke:#7c9dff}

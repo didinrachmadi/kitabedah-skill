@@ -1,0 +1,57 @@
+{
+ "audio_notes": "Voiceover narasi sangat jernih, renyah, dan profesional dengan pelafalan bahasa Indonesia yang natural. Sound design (SFX) klik di awal dan pertengahan cukup sinkron, suara mendidih di 00:15-00:18 terdengar pas. Namun, SFX klik mekanik di momen klimaks (00:29) masih terasa tipis/treble (seperti sakelar relay elektronik kecil) dan background music (BGM) terlalu tenggelam di latar belakang tanpa memberi tensi dramatis saat suhu naik ke 103 °C.",
+ "clarity_issues": [
+  "Pelepasan sifat magnet ferit di 00:24 hanya divisualisasikan dengan gelombang biru yang memudar; penonton awam akan lebih cepat paham jika ada animasi partikel/medan magnet yang mendadak buyar saat kena panas.",
+  "Istilah 'Titik Curie' di 00:23 berpotensi terdengar terlalu teknis untuk penonton awam TikTok jika tidak diberi padanan sehari-hari (misal: 'suhu batas hilang magnet').",
+  "Mekanisme tuas bawah yang terhubung ke sakelar listrik di 00:30 bergerak sangat cepat sehingga korelasi antara pegas lepas di tengah dan sakelar pemanas mati kurang tertangkap mata."
+ ],
+ "climax_notes": "Klimaks di 00:27-00:30 masih terasa anti-klimaks. Alih-alih mempertahankan kamera macro pada ferit yang terlepas secara mekanis dengan camera shake atau micro-impact punch, visual justru terpotong oleh pop-up teks 'KLIK!' bergaya kartun. SFX klik-nya juga kurang berbobot (kurang dentuman snap logam dan thud pegas bertekanan tinggi).",
+ "dead_moments": [
+  "00:06-00:07: Jeda setelah kalimat tanya 'Kok bisa?' menuju 'Kita bedah' masih menyisakan ruang hening mikro sekitar 0.8 detik yang terasa lambat untuk standar TikTok.",
+  "00:33-00:35: Jeda setelah kalimat 'Itu fisika' hingga akhir video diisi kartu komentar statis tanpa narasi selama ~1.5 detik, membunuh retensi akhir video dan merusak flow loop."
+ ],
+ "ending_loop_notes": "Ending belum infinite loop. Alih-alih menyambung langsung kembali ke kalimat pembuka ('Kamu pasti kenal bunyi ini...'), video justru berhenti dengan menampilkan kartu CTA komentar ('Mau dibedah apa lagi? Tulis di komentar') yang diiringi jeda hening sekitar 1.5 detik. Hal ini membuat replay terasa terputus.",
+ "fixed_from_last_time": [
+  {
+   "addressed": false,
+   "change": "Ganti 2 detik pertama (00:00-00:02) dengan footage live-action macro nyata: jempol menekan tuas magic com asli yang beruap panas sebagai visual thumb-stopping hook.",
+   "note": "Belum diubah. 00:00-00:02 masih 100% animasi 3D render (potongan tuas/termostat lalu zoom out ke bodi magic com 3D). Tidak ada footage live-action nyata jempol menekan tuas rice cooker beruap."
+  },
+  {
+   "addressed": true,
+   "change": "Pangkas semua jeda kosong antar kalimat (00:07, 00:15, 00:30) dan percepat narasi ke 1.1x agar durasi memadat dari ~37 detik ke 30-32 detik tanpa dead moment.",
+   "note": "Sebagian besar jeda antar-kalimat sudah dipangkas rapi dan durasi memadat dari ~37 detik ke ~34.5 detik. Namun masih tersisa micro-pause di 00:06 dan jeda kosong 1.5 detik di ending (00:33-00:35), sehingga belum mencapai target 30-32 detik."
+  },
+  {
+   "addressed": false,
+   "change": "Pertahankan kamera macro zoom pada ferit saat lepas di 00:31, tambahkan efek camera shake / micro-impact punch, dan tebalkan SFX dengan layer heavy metallic snap + spring thud.",
+   "note": "Kamera memang berada pada area ferit di 00:23-00:28, namun saat lepas di 00:29-00:30 tidak ada camera shake / impact punch, dan visual terpotong cutaway teks 'KLIK!'. Layer SFX juga masih tipis, belum ada heavy metallic snap + spring thud."
+  },
+  {
+   "addressed": true,
+   "change": "Beri label teks pembeda langsung pada visual 3D antara 'Magnet Permanen' (biru) dan 'Bantalan Ferit' (cokelat) di 00:24 agar konsep perpindahan kemagnetan langsung dipahami penonton awam.",
+   "note": "Sudah dipasang dengan sangat baik. Di 00:23-00:24 terdapat badge callout biru bertuliskan 'FERIT ->' menunjuk komponen cokelat dan 'MAGNET ->' menunjuk silinder biru dengan jelas."
+  },
+  {
+   "addressed": false,
+   "change": "Hapus total kartu CTA komentar di akhir (00:36) dan sambungkan kalimat penutup ('Itu fisika.') langsung ke kalimat pembuka ('Kamu pasti kenal bunyi ini...') tanpa jeda hening untuk menciptakan infinite audio loop.",
+   "note": "Belum diperbaiki. Kartu CTA 'Mau dibedah apa lagi? Tulis di komentar' masih muncul di 00:34 disertai jeda audio kosong di akhir video."
+  }
+ ],
+ "flow_notes": "Alur penceritaan (story arc) sangat solid dan logis: misteri/pertanyaan umum -> bedah anatomi -> fenomena air mendidih mentok di 100 °C -> batas Curie 103 °C -> mekanisme lepas & sakelar mati -> kesimpulan. Transisi antar-langkah (poin 1 sampai 5) mengalir mulus dan mudah diikuti.",
+ "hook_notes": "Hook audio cukup familiar bagi telinga orang Indonesia ('Kamu pasti kenal bunyi ini'), dan headline teks atas ('Nasi matang TANPA timer & TANPA chip?!') memancing rasa penasaran. Namun secara visual hook masih sangat dingin/klinis karena langsung menampilkan diagram 3D, bukan objek nyata sehari-hari. Di feed TikTok/Reels, 1 detik pertama butuh visual nyata yang relatable agar jempol berhenti scroll.",
+ "hook_score": 6,
+ "legibility": "Teks headline atas dan subtitle di area lower-third memiliki kontras tinggi (outline/background pill) dan berada di dalam safe zone TikTok/Reels. Namun, angka dan label pada widget termometer/status di bagian atas ('103/100 °C', 'HANGAT/MASAK', 'MENIT 33') berukuran terlalu kecil untuk dibaca di layar smartphone standar (6 inci). Bubble CTA di 00:34 juga berada di area yang rawan tertutup caption UI TikTok.",
+ "narrator_notes": "Narasi konsisten 100% menggunakan satu pengisi suara yang sama dari detik awal hingga akhir. Tidak ada anomali tone, pitch shift, perpindahan mikrofon, atau lonjakan ambience ruang. Pengucapan sangat artikulatif dan percaya diri.",
+ "narrator_uniform": true,
+ "overall_score": 7,
+ "pace": "just right",
+ "top_changes": [
+  "Ganti 2 detik pertama (00:00-00:02) dengan footage live-action nyata (POV jempol menekan tuas magic com berasap di dapur asli) sebelum transisi cut-in ke model 3D untuk meningkatkan thumb-stop rate di FYP.",
+  "Hapus total bubble CTA komentar di 00:34 dan pangkas habis dead-air 1.5 detik di akhir sehingga kalimat penutup 'Itu fisika.' langsung menyambung tanpa jeda ke hook awal ('KLIK! Kamu pasti kenal bunyi ini...') demi memicu replay loop otomatis.",
+  "Perkuat momen klimaks ferit lepas di 00:28-00:30: pertahankan zoom makro pada komponen mekanis, hilangkan cutaway teks 'KLIK!', tambahkan micro camera shake / screen punch, dan lapisi SFX dengan mechanical snap berbobot (metallic clank + spring thud).",
+  "Perbesar font size pada widget grafik suhu, angka derajat, dan indikator status menit di bagian atas agar informasinya terbaca jelas oleh pengguna ponsel berlayar 6 inci tanpa perlu memicingkan mata.",
+  "Pangkas micro-pause di 00:06-00:07 antara 'Kok bisa?' dan 'Kita bedah' agar transisi dari hook ke materi bedah anatomi tidak kehilangan momentum."
+ ],
+ "virality_estimate": "150K - 350K views di TikTok / Instagram Reels. Konten edutainment yang sangat rapi dan berbobot untuk kalangan sains & umum, namun belum menembus 1M+ views karena visual hook 2 detik pertama belum live-action/relatable dan belum memanfaatkan replay-loop retention hack."
+}

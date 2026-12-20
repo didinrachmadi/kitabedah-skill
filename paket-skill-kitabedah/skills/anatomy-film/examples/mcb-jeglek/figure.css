@@ -1,0 +1,49 @@
+/* Materials: each re-points the kit's shade variables, so slabs and turned parts share one shading. */
+.iso{--mb-print:#3a3a3e}
+.mat-housing{--anatomy-shade-0:#c9c9c6;--anatomy-shade-1:#d5d5d2;--anatomy-shade-2:#dfdfdc;--anatomy-shade-3:#e8e8e5;--anatomy-top:#f1f1ee}
+.mat-plate{--anatomy-shade-0:#bdbdbb;--anatomy-shade-1:#c7c7c5;--anatomy-shade-2:#d0d0ce;--anatomy-shade-3:#d8d8d6;--anatomy-top:#dcdcda}
+.mat-rail{--anatomy-shade-0:#a9adb3;--anatomy-shade-1:#b6babf;--anatomy-shade-2:#c3c6cb;--anatomy-shade-3:#cfd2d6;--anatomy-top:#dadde0}
+.mat-steel{--anatomy-shade-0:#9da1a8;--anatomy-shade-1:#aeb2b8;--anatomy-shade-2:#bfc2c8;--anatomy-shade-3:#cdd0d5;--anatomy-top:#dcdee2}
+.mat-chute{--anatomy-shade-0:#6f737a;--anatomy-shade-1:#7d8188;--anatomy-shade-2:#8b8f96;--anatomy-shade-3:#999ca3;--anatomy-top:#a7aab0}
+.mat-copper{--anatomy-shade-0:#a85a33;--anatomy-shade-1:#bd6b3f;--anatomy-shade-2:#cf7d4d;--anatomy-shade-3:#de8f5e;--anatomy-top:#e9a173}
+.mat-brass{--anatomy-shade-0:#a6842f;--anatomy-shade-1:#b8953a;--anatomy-shade-2:#c9a647;--anatomy-shade-3:#d6b457;--anatomy-top:#e2c36a}
+.mat-silver{--anatomy-shade-0:#c5c7cb;--anatomy-shade-1:#d2d4d8;--anatomy-shade-2:#dfe0e3;--anatomy-shade-3:#eaebed;--anatomy-top:#f5f5f6}
+.mat-dark{--anatomy-shade-0:#2e2f33;--anatomy-shade-1:#37383d;--anatomy-shade-2:#414247;--anatomy-shade-3:#4b4c52;--anatomy-top:#56575d}
+.mat-fiber{--anatomy-shade-0:#5c4a3b;--anatomy-shade-1:#675444;--anatomy-shade-2:#725e4d;--anatomy-shade-3:#7d6856;--anatomy-top:#88735f}
+.mat-wire{--anatomy-shade-0:#1d1e21;--anatomy-shade-1:#26272b;--anatomy-shade-2:#303135;--anatomy-shade-3:#3a3b40;--anatomy-top:#45464b}
+.mat-invar{--anatomy-shade-0:#7d8fa6;--anatomy-shade-1:#8c9db3;--anatomy-shade-2:#9babbf;--anatomy-shade-3:#aab9cb;--anatomy-top:#bac7d6}
+.mat-dark .iso-line,.mat-wire .iso-line,.mat-chute .iso-line{stroke:#111214}
+.mat-copper .iso-line,.mat-brass .iso-line{stroke:#5c3218}
+
+/* The bimetal glows as it heats (--hot 0..1 is set from the model). */
+.mb-svg [data-part="bimetal"] .iso-shade,.mb-svg [data-part="bimetal"] .iso-top{filter:none}
+.mb-svg [data-part="bimetal"]{--glow:calc(var(--hot,0) * 78%)}
+.mb-svg [data-part="bimetal"] .mat-brass .iso-shade[data-shade="0"]{fill:color-mix(in srgb,#e2470f var(--glow),#a6842f)}
+.mb-svg [data-part="bimetal"] .mat-brass .iso-shade[data-shade="1"]{fill:color-mix(in srgb,#ee5514 var(--glow),#b8953a)}
+.mb-svg [data-part="bimetal"] .mat-brass .iso-shade[data-shade="2"]{fill:color-mix(in srgb,#f86219 var(--glow),#c9a647)}
+.mb-svg [data-part="bimetal"] .mat-brass .iso-shade[data-shade="3"]{fill:color-mix(in srgb,#ff7424 var(--glow),#d6b457)}
+.mb-svg [data-part="bimetal"] .mat-brass .iso-top{fill:color-mix(in srgb,#ff9a4a var(--glow),#e2c36a)}
+.mb-svg [data-part="bimetal"] .mat-invar .iso-shade{fill:color-mix(in srgb,#f0662a calc(var(--hot,0) * 62%),#9babbf)}
+.mb-svg [data-part="bimetal"] .mat-invar .iso-top{fill:color-mix(in srgb,#ff8a3d calc(var(--hot,0) * 62%),#bac7d6)}
+.mb-svg [data-part="bimetal"]{filter:drop-shadow(0 0 calc(var(--hot,0) * 5px) rgba(255,98,26,calc(var(--hot,0) * .9)))}
+
+.mb-hole{fill:#8e8e8c;stroke:none}
+.mb-spring{stroke-width:calc(var(--anatomy-weight,1px) * 1.25)}
+.mb-print{fill:var(--mb-print);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;stroke:none}
+.mb-printbox{fill:none;stroke:var(--mb-print);stroke-width:.35}
+.mb-window{fill:#d93a2a;stroke:#3a3a3e;stroke-width:.3}
+.mb-window[data-state="off"]{fill:#2f9e57}
+
+/* Phenomena: the arc in the chute and the flow of current along the conductors. */
+.mb-arc path{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.mb-arc .glow{stroke:#ff8a1f;stroke-width:9px;stroke-opacity:.35}
+.mb-arc .core{stroke:#fff6c2;stroke-width:2.2px}
+.mb-flow path{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.mb-flow .flow-glow{stroke:var(--flow,#2f7df6);stroke-width:6px;stroke-opacity:.16}
+.mb-flow .flow-dash{stroke:var(--flow,#2f7df6);stroke-width:2.2px;stroke-dasharray:3 6}
+
+.mb-svg [data-on] .iso-line{stroke:var(--anatomy-lit)}
+.mb-stage{cursor:pointer;touch-action:pan-y}
+.mb-stage:focus-visible{outline:1px solid var(--anatomy-muted);outline-offset:6px}
+.mb-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mb-svg ellipse,.mb-svg rect,.mb-svg text{vector-effect:non-scaling-stroke}

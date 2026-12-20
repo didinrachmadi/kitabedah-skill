@@ -1,0 +1,9 @@
+Magic com, setrika, dispenser nyala bareng… jeglek! Itu bukan MCB-nya rusak, justru dia lagi kerja 🔌
+
+Rumah 900 VA dapat MCB 4 A dari PLN. Tiga alat tadi plus lampu dan TV totalnya sekitar 1250 W: 1250 ÷ 220 V ≈ 5,7 A, lewat batas. Arus segitu bikin bilah bimetal di dalam MCB (dua logam yang direkatkan) panas dan melengkung. Beberapa menit kemudian bilahnya mendorong tuas pemicu, pegas langsung buka kontak: jeglek! Kalau korsleting, nggak pakai nunggu: kumparannya menyentak kontak dalam hitungan milidetik.
+
+Kalau jeglek: matiin dulu beberapa alat, baru naikin lagi tuasnya. Sering jeglek padahal alatnya sedikit? Jangan dipaksa, panggil teknisi atau lapor lewat PLN Mobile. Jangan ganti MCB sendiri dengan yang lebih besar: itu pelanggaran (P2TL). Butuh daya lebih? Ajukan tambah daya ke PLN.
+
+Coba cek MCB di meteran rumahmu: tulisannya berapa A? Terus mau dibedah apa lagi? Tulis di komentar 👇
+
+#mcb #listrik #pln #jeglek #sains #fisika #edukasi #faktaunik #tipsrumah #anatomi

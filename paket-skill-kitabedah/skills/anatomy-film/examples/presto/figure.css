@@ -1,0 +1,118 @@
+/* Materials: each re-points the kit's shade variables, so slabs and turned parts share one shading. */
+.mat-alu{--anatomy-shade-0:#b6bac0;--anatomy-shade-1:#c4c8cd;--anatomy-shade-2:#d2d5d9;--anatomy-shade-3:#dfe1e4;--anatomy-top:#ebedef}
+.mat-steel{--anatomy-shade-0:#a3a9b1;--anatomy-shade-1:#b3b8bf;--anatomy-shade-2:#c3c7cd;--anatomy-shade-3:#d1d4d9;--anatomy-top:#dfe1e5}
+.mat-brass{--anatomy-shade-0:#a6842f;--anatomy-shade-1:#b8953a;--anatomy-shade-2:#c9a647;--anatomy-shade-3:#d6b457;--anatomy-top:#e2c36a}
+.mat-body{--anatomy-shade-0:#c3c4c6;--anatomy-shade-1:#cdced0;--anatomy-shade-2:#d7d8da;--anatomy-shade-3:#e0e1e3;--anatomy-top:#e8e9ea}
+.mat-enamel{--anatomy-shade-0:#2b2c30;--anatomy-shade-1:#323337;--anatomy-shade-2:#3a3b40;--anatomy-shade-3:#43444a;--anatomy-top:#4b4c52}
+.mat-iron{--anatomy-shade-0:#34353a;--anatomy-shade-1:#3d3e43;--anatomy-shade-2:#47484d;--anatomy-shade-3:#515258;--anatomy-top:#5b5c62}
+.mat-bakelite{--anatomy-shade-0:#242528;--anatomy-shade-1:#2c2d31;--anatomy-shade-2:#35363a;--anatomy-shade-3:#3e3f44;--anatomy-top:#48494e}
+.mat-rubber{--anatomy-shade-0:#2a2a2c;--anatomy-shade-1:#323234;--anatomy-shade-2:#3a3a3d;--anatomy-shade-3:#424245;--anatomy-top:#4a4a4d}
+.mat-dark{--anatomy-shade-0:#2e2f33;--anatomy-shade-1:#37383d;--anatomy-shade-2:#414247;--anatomy-shade-3:#4b4c52;--anatomy-top:#56575d}
+.mat-red{--anatomy-shade-0:#b8261d;--anatomy-shade-1:#cc3024;--anatomy-shade-2:#dc3c2e;--anatomy-shade-3:#e9503f;--anatomy-top:#f2685a}
+.mat-red .iso-line{stroke:#6e140e}
+.mat-enamel .iso-line,.mat-iron .iso-line,.mat-bakelite .iso-line,.mat-rubber .iso-line,.mat-dark .iso-line{stroke:#0e0e10}
+.mat-brass .iso-line{stroke:#5c3e18}
+
+.pr-svg ellipse,.pr-svg rect,.pr-svg text{vector-effect:non-scaling-stroke}
+.pr-hollow>.iso-solid>.iso-fill{fill-rule:evenodd}
+.pr-plate{fill:#f2f2f0;stroke:none}
+.pr-screw{fill:#8d9097;stroke:#55585e;stroke-width:.5px}
+.pr-well{fill:#2f3034;stroke:none}
+.pr-wellfloor{fill:#26272a;stroke:none}
+.pr-well[data-shade]{stroke:none}
+.pr-well[data-shade="0"]{fill:#202124}.pr-well[data-shade="1"]{fill:#26272a}.pr-well[data-shade="2"]{fill:#2c2d31}.pr-well[data-shade="3"],.pr-well[data-shade="4"]{fill:#333438}
+.pr-port{fill:#141416;stroke:none}
+
+/* Inside the pot: the anodised wall, the spun floor, fill marks, rivets. */
+.pr-coat{stroke:none}
+.pr-coat[data-shade="0"]{fill:#a9adb3}.pr-coat[data-shade="1"]{fill:#b3b7bc}.pr-coat[data-shade="2"]{fill:#bdc0c5}.pr-coat[data-shade="3"],.pr-coat[data-shade="4"]{fill:#c7cace}
+.pr-floor{fill:#c3c6cb;stroke:none}
+.pr-spin{fill:none;stroke:#b1b5ba;stroke-width:.4}
+.pr-mark{fill:none;stroke:#8c9097;stroke-width:var(--anatomy-weight)}
+.pr-rivet{fill:#c9ccd1;stroke:#8c9097;stroke-width:.5px}
+
+/* Cut faces: lighter than the surfaces so the section reads as freshly cut metal. */
+.pr-cut{stroke:none}
+.pr-face[data-shade="0"],.pr-face[data-shade="1"]{--cut-alu:#d5d8dc;--cut-steel:#c4c9cf;--cut-brass:#d8b75e;--cut-rubber:#3c3d41}
+.pr-face[data-shade="2"],.pr-face[data-shade="3"],.pr-face[data-shade="4"]{--cut-alu:#e0e2e5;--cut-steel:#cfd3d8;--cut-brass:#e1c270;--cut-rubber:#45464a}
+.pr-cut[data-m="alu"]{fill:var(--cut-alu,#dadcdf)}
+.pr-cut[data-m="steel"]{fill:var(--cut-steel,#c9cdd2)}
+.pr-cut[data-m="brass"]{fill:var(--cut-brass,#dcbc66)}
+.pr-cut[data-m="rubber"]{fill:var(--cut-rubber,#404145)}
+.pr-wire{fill:#9aa1aa;stroke:#4d535b;stroke-width:.25}
+.pr-bore{stroke:none}
+.pr-bore[data-shade="0"]{fill:#6f757d}.pr-bore[data-shade="1"]{fill:#7c828a}.pr-bore[data-shade="2"]{fill:#8a9098}.pr-bore[data-shade="3"],.pr-bore[data-shade="4"]{fill:#989ea5}
+.pr-cavity{fill:#8b9097;stroke:none}
+.pr-clog{fill:#c2412a;stroke:#6e1e10;stroke-width:.3}
+
+/* Water and the rack. */
+.pr-water{fill:#c7dceb;stroke:none;opacity:.62;mix-blend-mode:multiply}
+.pr-water-top{fill:#d3e4f0;stroke:none;opacity:.78}
+.pr-waterline{fill:none;stroke:#7f9db0;stroke-width:var(--anatomy-weight)}
+.pr-bubble{fill:#eef6fb;stroke:#7f9db0;stroke-width:.4px}
+.pr-ripple{fill:none;stroke:#7f9db0;stroke-width:.45px}
+.pr-rack{fill:#d3d6da;stroke:none}
+.pr-hole{fill:#8f949b;stroke:#7b8087;stroke-width:.3}
+.pr-rack-rim{fill:none;stroke:#8a8f96;stroke-width:.5}
+
+/* Banana leaf. */
+.pr-leaf-fill{fill:#9db57c;stroke:none}
+.pr-vein{fill:none;stroke:#87a066;stroke-width:.35}
+.pr-midrib{fill:none;stroke:#748f55;stroke-width:1.6}
+
+/* The bandeng: silver flank, blue-grey back, small scales. */
+.pr-flesh{fill:#d6dbe1;stroke:none}
+.pr-belly{fill:#aab2bc;stroke:none}
+.pr-skin{opacity:calc(1 - var(--xray,0) * .82)}
+.pr-skin-flank{fill:#dfe3e8;stroke:none}
+.pr-skin-back{fill:#93a1ae;stroke:none;opacity:.85}
+.pr-scale{fill:none;stroke:#9fa9b4;stroke-width:.32}
+.pr-lateral{fill:none;stroke:#6f7b88;stroke-width:.7}
+.pr-gill{fill:none;stroke:#59636e;stroke-width:var(--anatomy-weight)}
+.pr-eyelid{fill:#e9edf1;stroke:#7d8792;stroke-width:.5px}
+.pr-eye{fill:#1f2125;stroke:none}
+.pr-glint{fill:#ffffff;stroke:none}
+.pr-fin{fill:#c8ced5;stroke:none;opacity:.92}
+.pr-finray{fill:none;stroke:#98a2ad;stroke-width:.4}
+
+/* X-ray: flesh turns pink and the skeleton shows; --soft cross-fades crisp bones into limp, cream ones. */
+.pr-xray{opacity:var(--xray,0)}
+.pr-xray-flesh{fill:#f1c3b2;stroke:none;opacity:.9}
+.pr-bones[data-bones="hard"]{opacity:calc(1 - var(--soft,0))}
+.pr-bones[data-bones="soft"]{opacity:var(--soft,0)}
+.pr-bones path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pr-bone-edge{stroke:#5a4a48;stroke-width:1.9px}
+.pr-bone{stroke:#ffffff;stroke-width:.95px}
+.pr-bone-edge.pr-fine{stroke-width:1.5px;stroke:#6a5654}
+.pr-bone.pr-fine{stroke-width:.6px}
+.pr-vert-edge{fill:none!important;stroke:#5a4a48;stroke-width:1.5px}
+.pr-vert{fill:#ffffff!important;stroke:none}
+.pr-bone-edge.pr-skull{stroke-width:1.3px}
+.pr-bone.pr-skull{stroke-width:.6px}
+.pr-skullfill{fill:#fff3ee;stroke:none;opacity:.55}
+.pr-bones[data-bones="soft"] .pr-bone-edge,.pr-bones[data-bones="soft"] .pr-vert-edge{stroke:#c9a98a}
+.pr-bones[data-bones="soft"] .pr-bone{stroke:#f6e7c8}
+.pr-bones[data-bones="soft"] .pr-vert{fill:#f6e7c8!important}
+.pr-svg path,.pr-svg circle{vector-effect:non-scaling-stroke}
+
+/* Exterior details. */
+.pr-notch{fill:#9ea3aa;stroke:none}
+.pr-hang{fill:#151517;stroke:#0b0b0c;stroke-width:.5px}
+.pr-tabhole{fill:#5d6168;stroke:none}
+
+/* Phenomena: gas flames, steam in the pot, jets. */
+.pr-flames path{stroke:none}
+.pr-flame{fill:#3d78ff;opacity:.78}
+.pr-flame-core{fill:#a9c8ff;opacity:.9}
+.pr-steam-dot{fill:#8fa3b4;stroke:none}
+.pr-speck{fill:#fff7e6;stroke:#d6b98d;stroke-width:.35px}
+.pr-wisp,.pr-jet{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pr-wisp{stroke:#9eabb3}
+.pr-jet{stroke:#a6b6c2}
+.pr-jet-core{fill:none;stroke:#8fa6b8;stroke-linecap:round}
+.pr-puff{fill:#b9c8d4;stroke:none}
+
+.pr-svg [data-on] .iso-line,.pr-svg [data-on].iso-line{stroke:var(--anatomy-lit)}
+.pr-stage{cursor:pointer;touch-action:pan-y}
+.pr-stage:focus-visible{outline:1px solid var(--anatomy-muted);outline-offset:6px}
+.pr-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

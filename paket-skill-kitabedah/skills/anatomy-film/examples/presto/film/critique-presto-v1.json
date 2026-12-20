@@ -1,0 +1,31 @@
+{
+ "audio_notes": "Clean studio-quality voiceover with solid frequency balance and presence. Foley sound effects ('PSSST!' steam hiss, clicks, pressure whooshes) deliver crisp tactile feedback. Background music is well-leveled under dialogue without masking key terms.",
+ "clarity_issues": [
+  "00:10–00:15: Displays 1,00 bar gauge on the telemetry, but Indonesian e-commerce listings and manuals frequently cite 1 kg/cm² or 1 atm; an ordinary viewer won't realize they refer to the same pressure level.",
+  "00:16–00:20: States that +20 °C (120 °C) softens bones in ~1.5 hours, but omits the underlying physical/biological reason (collagen hydrolysis into soluble gelatin) why 100 °C fails even after hours.",
+  "00:27–00:29: The clogged vent scenario ('MAMPET!') and spring safety valve release is rushed through in barely 2 seconds, making the mechanical fail-safe hard to digest for casual viewers."
+ ],
+ "climax_notes": "The peak dramatic tension occurs at 00:27–00:29 ('MAMPET!' pressure spike to 129,5 °C / 1,63 bar), but it is cut off too abruptly before viewers feel the danger or appreciate the spring valve's emergency response. The bone-softening payoff at 00:15–00:18 is also understated, relying only on a diagram color shift rather than a visceral structural breakdown.",
+ "dead_moments": [
+  "00:06–00:08: Static cutaway pause ('Kita bedah panci presto') where the pot sits on the burner without dynamic visual progression before the temperature starts rising.",
+  "00:18–00:20: The timer counts up (+15 to +85 min) over a static cross-section of the fish for nearly 3 seconds with minimal visual momentum.",
+  "00:38–00:40: Lingering hold on the bubbling pot cross-section during the outro with no new graphic stimuli before restarting the loop."
+ ],
+ "ending_loop_notes": "The loop setup at 00:38–00:40 ('Bukan sulap, cuma uap yang dikunci. Makanya...') fails grammatically and semantically when connecting back to the opening line ('Bandeng dikukus biasa, durinya tetap keras'). Furthermore, dropping the affiliate pitch ('link di bio' at 00:36) right before the loop destroys the seamless re-watch illusion.",
+ "flow_notes": "The narrative arc moves logically from everyday kitchen problem to thermodynamics to safety engineering, but the sudden shift at 00:33 from a science explainer into a transactional buying checklist ('link di bio') feels jarring and commercial.",
+ "hook_notes": "00:00–00:02 clearly establishes the contrast ('Bandeng dikukus biasa, durinya tetap keras'), but the visual presentation is too clinical. A flat 2D vector fish on a gray steamer rack lacks the scroll-stopping visceral impact of a real bone snap or pressure burst.",
+ "hook_score": 7,
+ "legibility": "On-screen subtitles in yellow/white boxed text are crisp, well-centered, and safely clear of the bottom UI. However, the top telemetry numbers (0,47 bar, +82 menit) are small, and the right-hand pointer 'PENGUNCI TUTUP' at 00:31 is dangerously close to the TikTok/Reels right-side engagement buttons (like/comment/share/bookmark).",
+ "narrator_notes": "The voiceover is completely uniform from start to end. The vocal texture, pitch range, delivery energy, mic proximity, and room acoustics remain consistent across all cuts without any jarring splice artifacts or model shifts.",
+ "narrator_uniform": true,
+ "overall_score": 8,
+ "pace": "just right",
+ "top_changes": [
+  "Fix loop grammar: Reword the final phrase ('Makanya...') so it forms a coherent, continuous thought when flowing back into the opening hook line ('Bandeng dikukus biasa...').",
+  "Enhance the 0–2s hook visual: Replace the static 2D fish illustration with a visceral tactile demonstration (e.g. chopsticks failing to snap a raw hard bone vs effortlessly slicing presto bandeng).",
+  "Clear safe-zone hazards: Pull right-edge annotations like 'PENGUNCI TUTUP' (00:31) inward away from TikTok/Reels action buttons, and increase the size/weight of the pressure gauge readings.",
+  "Give the 'MAMPET!' emergency valve beat breathing room (00:27–00:29): Add a distinct audio alert or visual pulse to let the danger of pressure buildup land before showing the valve release.",
+  "Smooth the affiliate transition: Bridge the educational safety breakdown into the buying recommendation (00:33–00:36) more naturally so it doesn't feel like an abrupt ad drop."
+ ],
+ "virality_estimate": "150,000 – 450,000 views organically on Indonesian TikTok/Reels (solid performance in cooking/edutainment niches, but capped below breakout 1M+ scale by the academic visual hook and sudden affiliate CTA)."
+}

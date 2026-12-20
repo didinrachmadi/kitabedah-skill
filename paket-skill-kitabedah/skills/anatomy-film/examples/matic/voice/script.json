@@ -1,0 +1,101 @@
+{
+  "title": "Kok motor matic nggak pernah oper gigi?",
+  "topic": "A plain-words explainer for people with no engineering background: why a scooter (Honda BeAT numbers) never needs a gear pedal. A motor bebek (underbone) shifts gears with a foot pedal, 'cetek, cetek'. A matic has no pedal: inside its CVT, two pulleys joined by a V-belt do the job of gears, and their size changes by itself. The front pulley is turned by the engine, the rear one turns the wheel. Pulling away, the belt runs small in front and big at the back (2.52:1, like first gear: a strong pull). As the engine spins faster, six roller weights in the front pulley are flung outward (like riding a merry-go-round) and squeeze its two slanted halves together, so the belt is pushed outward and rides a bigger circle. The belt cannot stretch, so at the back it sinks deeper and the rear pulley's spring gives way: big in front, small behind (0.82:1, like top gear), with no click. That is why at full throttle the engine note holds while the scooter keeps speeding up. The last line loops into the first ('Giginya pindah sendiri. Beda sama... motor bebek: oper gigi pakai kaki').",
+  "voice": "Sadachbia",
+  "narrator": "One consistent narrator for the whole script: a fired-up young Indonesian guy explaining how things work on TikTok to friends who are not engineers, energetic and punchy but never rushed, casual Jakarta tone, playful and curious. He says the gear click 'cetek!' crisply, like a sound effect, and imitates a scooter revving with a big rising 'ngeeeng!'. Keep exactly the same voice, pitch, energy and mic distance from the first line to the last. Short, snappy pauses between sentences.",
+  "vocabulary": [
+    "cetek",
+    "bebek",
+    "puli",
+    "roller",
+    "belt",
+    "ngeeeng",
+    "komidi putar",
+    "molor"
+  ],
+  "aliases": {
+    "RPM": "rpm",
+    "ngeng": "ngeeeng",
+    "ngeeng": "ngeeeng",
+    "nging": "ngeeeng",
+    "over": "oper",
+    "enggak": "nggak",
+    "terdorong": "kedorong",
+    "terlempar": "kelempar",
+    "merapatkan": "ngerapatin",
+    "ngerapetin": "ngerapatin",
+    "merapatin": "ngerapatin",
+    "komedi": "komidi",
+    "pernya": "per-nya",
+    "ctek": "cetek",
+    "cetrek": "cetek",
+    "memutar": "muterin",
+    "puter": "muter",
+    "matik": "matic"
+  },
+  "pauseMarkup": {
+    "... ngeeeng!": " <short pause> ngeeeng!"
+  },
+  "pauses": {
+    "sentence": 0.3,
+    "comma": 0.2,
+    "inner": 0.1,
+    "before": {
+      "ngeeeng": 0.3
+    },
+    "after": {
+      "bisa": 0.12
+    },
+    "hold": {
+      "ngeeeng": 0.45
+    },
+    "sound": "ngeeeng!"
+  },
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Motor bebek: oper gigi pakai kaki. Cetek, cetek!",
+      "caption": "Motor bebek: oper gigi pakai kaki. Cetek, cetek!"
+    },
+    {
+      "id": "b1",
+      "tts": "Motor matic? Nggak ada pedal giginya. Tinggal gas... ngeeeng! Kok bisa? Kita bedah.",
+      "caption": "Motor matic? Nggak ada pedal giginya. Tinggal gas… ngeeeng! Kok bisa? Kita bedah."
+    },
+    {
+      "id": "b2",
+      "tts": "Di dalamnya ada dua puli, disambung belt. Puli depan diputar mesin, puli belakang muterin roda.",
+      "caption": "Di dalamnya ada dua puli, disambung belt. Puli depan diputar mesin, puli belakang muterin roda."
+    },
+    {
+      "id": "b3",
+      "tts": "Pas mulai jalan: depan kecil, belakang besar. Kayak gigi satu: tarikannya kuat.",
+      "caption": "Pas mulai jalan: depan kecil, belakang besar. Kayak gigi 1: tarikannya kuat."
+    },
+    {
+      "id": "b4",
+      "tts": "Makin kencang mesin muter, enam roller di puli depan makin kelempar ke luar, kayak kita di komidi putar. Roller ini ngerapatin pulinya.",
+      "caption": "Makin kencang mesin muter, 6 roller di puli depan makin kelempar ke luar, kayak kita di komidi putar. Roller ini ngerapatin pulinya."
+    },
+    {
+      "id": "b5",
+      "tts": "Pulinya kan miring, jadi belt kedorong naik: lingkarannya membesar. Belt nggak bisa molor, jadi di belakang, belt-nya turun. Per-nya ngalah.",
+      "caption": "Pulinya kan miring, jadi belt kedorong naik: lingkarannya membesar. Belt nggak bisa molor, jadi di belakang, belt-nya turun. Per-nya ngalah."
+    },
+    {
+      "id": "b6",
+      "tts": "Depan besar, belakang kecil: kayak gigi empat, buat ngebut. Dan pindahnya mulus, tanpa cetek.",
+      "caption": "Depan besar, belakang kecil: kayak gigi 4, buat ngebut. Dan pindahnya mulus, tanpa cetek."
+    },
+    {
+      "id": "b7",
+      "tts": "Makanya pas digas, suara mesinnya nahan, tapi motornya terus nambah kencang.",
+      "caption": "Makanya pas digas, suara mesinnya nahan, tapi motornya terus nambah kencang."
+    },
+    {
+      "id": "b8",
+      "tts": "Giginya pindah sendiri. Beda sama...",
+      "caption": "Giginya pindah sendiri. Beda sama…"
+    }
+  ]
+}

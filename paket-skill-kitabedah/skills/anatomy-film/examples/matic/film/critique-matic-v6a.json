@@ -1,0 +1,58 @@
+{
+ "audio_notes": "Kualitas rekaman voiceover sangat bersih dan vokal terdengar renyah di mid-range. SFX 'cetek-cetek' di awal sinkron. Namun, peluang emas audio contrast di 00:36-00:38 terlewatkan: tidak ada efek suara motor bebek 'ngeeeng - cetek - ngeeeng' untuk diadu dengan dengungan monoton mesin matic, sehingga deskripsi 'suara mesin nahan' kurang memiliki bukti auditori yang nyata.",
+ "clarity_issues": [
+  "00:04-00:07: Jeda transisi luar ke jeroan CVT terlalu bertele-tele ('Tinggal gas... Kok bisa? Kita bedah'), menunda inti sains terlalu lama untuk video berdurasi 40 detik.",
+  "00:25: Inset diagram 2D penampang samping puli depan memiliki ukuran font mikro ('diam', 'digeser roller', 'belt naik') dengan warna kontras rendah yang tidak terbaca di layar HP tanpa memperbesar layar.",
+  "00:28-00:31: Penjelasan 'belt nggak bisa molor dan per ngalah' secara verbal sangat bagus, namun visual kompresi per puli belakang terlalu halus sehingga pergerakan mekanisnya kurang terasa dramatis bagi orang awam.",
+  "00:36-00:38: Fenomena CVT 'suara mesin nahan tapi motor makin kencang' hanya dijelaskan lewat ucapan narator tanpa visualisasi grafik RPM konstan vs speed melonjak yang kontras."
+ ],
+ "climax_notes": "Di 00:32 saat mencapai rasio gigi atas ('≈ GIGI 4', rasio 0,82 : 1), penyampaiannya antiklimaks. Hanya muncul badge statis dan lingkaran kuning tanpa camera punch zoom, tanpa motion/speed lines, dan tanpa SFX whoosh/impact yang memberi sensasi 'overdrive' kecepatan tinggi.",
+ "dead_moments": [
+  "00:05-00:07: Jeda 2 detik motor matic jalan pelan sebelum masuk ke jeroan CVT ('Kok bisa? Kita bedah'). Penonton modern TikTok bisa swipe away di titik ini.",
+  "00:38-00:41: Bagian akhir saat motor matic melaju lurus dari 50 ke 62 km/h terasa statis dan repetitif karena sains inti sudah selesai dijelaskan."
+ ],
+ "ending_loop_notes": "Looping di 00:41-00:42 dieksekusi dengan sangat rapi dan cerdas. Kalimat penutup 'Beda sama...' memotong pas saat frame kembali ke kaki oper gigi bebek di 00:00 ('Motor bebek: oper gigi pakai kaki'), membentuk kalimat berulang yang mulus tanpa jeda canggung.",
+ "fixed_from_last_time": [
+  {
+   "addressed": true,
+   "change": "Fix the top headline typo at 00:28 from 'Belt nggak motor: di belakang turun' to 'Belt nggak bisa molor: di belakang turun'.",
+   "note": "Typo 'motor' sudah dibenahi. Headline diganti menjadi 'Panjang belt tetap: di belakang turun' dan subtitle/VO sinkron mengucapkan 'Belt nggak bisa molor'."
+  },
+  {
+   "addressed": false,
+   "change": "Insert the stepped revs audio contrast at 00:36-00:38: play a distinct 'ngeeeng - cetek - ngeeeng' bebek gear shift against the smooth continuous drone of the matic scooter to make the auditory symptom instantly tangible.",
+   "note": "Belum dimasukkan. Di 00:36-00:38 hanya ada suara dengungan mesin matic; audio kontras motor bebek oper gigi bertahap tidak ada."
+  },
+  {
+   "addressed": false,
+   "change": "Rework the 00:00-00:02 hook into an instant split-screen: Bebek with busy foot shifting ('cetek-cetek') on the left vs Honda BeAT with red 'NO PEDAL' on the right, anchoring the core topic immediately.",
+   "note": "Belum sesuai request. Tampilan masih menggunakan kartu bertumpuk atas-bawah (vertical stack), bukan split-screen kiri-kanan instan, dan tanda silang merah 'NO PEDAL' baru muncul terlambat di 00:04."
+  },
+  {
+   "addressed": false,
+   "change": "Inject dynamic kinetic impact at the 00:32 climax ('≈ GIGI 4'): add a camera punch zoom, anime speed lines / motion blur, and a crisp whoosh SFX when shifting into overdrive.",
+   "note": "Belum diimplementasikan. Transisi ke badge Gigi 4 masih statis tanpa punch zoom, speed lines, maupun SFX whoosh yang bertenaga."
+  },
+  {
+   "addressed": false,
+   "change": "Optimize safe zones and text scale: enlarge the diagram micro-text at 00:25, raise bottom subtitles by 80px out of the TikTok caption area, and pad the top-right telemetry away from edge icons.",
+   "note": "Hanya separuh beres (posisi subtitle di bawah sudah cukup terangkat aman), tetapi teks skematik puli 2D di 00:25 masih berukuran mikro dan susah dibaca di smartphone."
+  }
+ ],
+ "flow_notes": "Struktur narasi logis dan runut mengalir: dimulai dari komparasi bebek vs matic, pengenalan 2 puli + belt, prinsip roller sentrifugal (komedi putar), puli miring, belt tak bisa molor + per ngalah, perbandingan rasio gigi 1 ke gigi 4, hingga sensasi mesin nahan. Pemilihan kosakata bahasa Indonesia sangat natural, akrab di telinga komuter Indonesia ('molor', 'ngalah', 'cetek', 'ngerapatin puli').",
+ "hook_notes": "Skor 7/10 di detik 00:00-00:02. Headline utama 'Kok motor matic nggak pernah oper gigi?' cukup kuat memantik rasa penasaran. Namun layout atas-bawah membuat visual matic di bawah terkesan pasif di 2 detik awal (belum ada tanda silang merah 'Nggak ada pedal' sampai detik 00:04), sehingga kontras visualnya belum se-instan yang diharapkan untuk swipe-stopping rate tinggi.",
+ "hook_score": 7,
+ "legibility": "Tipografi judul atas tebal dan tegas. Subtitle bawah berkontras tinggi (hitam-kuning) dan terangkat di atas caption area TikTok. Namun, diagram 2D di 00:25 memiliki teks sangat kecil ('diam', 'digeser roller', 'belt naik') yang tidak ramah mobile. Telemetri atas-kanan cukup jelas meski indikator teks merahnya agak tipis.",
+ "narrator_notes": "Suara narator 100% konsisten dari detik 00:00 hingga 00:42. Karakter suara berat, artikulasi jernih, mic presence, pitch, serta level energi identik tanpa ada sambungan beda take atau perubahan tuning.",
+ "narrator_uniform": true,
+ "overall_score": 7,
+ "pace": "slightly slow",
+ "top_changes": [
+  "1. Tambahkan kontras audio stepped revs di 00:36-00:38: Masukkan SFX motor bebek oper gigi 'ngeeeng - cetek - ngeeeng' lalu adu langsung dengan suara drone matic 'nguuuung' yang stabil agar telinga penonton langsung ngeh.",
+  "2. Ledakkan klimaks 00:32 (Gigi 4): Pasang camera punch zoom ke arah puli, berikan efek anime speed lines, dan bunyikan crisp whoosh SFX saat badge '≈ GIGI 4' muncul.",
+  "3. Rombak hook 00:00-00:02 jadi true side-by-side split screen: Sebelah kiri kaki bebek sibuk 'cetek-cetek', sebelah kanan Honda BeAT dengan tanda silang merah besar 'NO PEDAL' sejak frame pertama.",
+  "4. Perbesar mikro-teks diagram 2D di 00:25: Naikkan ukuran font label 'diam', 'digeser roller', dan 'belt naik' minimal 2x lipat dengan outline kontras agar kebaca di layar smartphone 6 inci.",
+  "5. Pangkas dead air 00:04-00:07: Potong 1,5 detik motor jalan sebelum bedah CVT; langsung sambungkan ucapan 'Nggak ada pedal giginya' dengan animasi x-ray CVT tanpa jeda 'Kok bisa? Kita bedah'."
+ ],
+ "virality_estimate": "100.000 - 300.000 views di TikTok dan Instagram Reels. Konten ini punya fondasi sains yang kuat dan sangat relevan bagi pengendara harian di Indonesia, namun retensinya akan bocor di 3 detik pertama jika hook visual dan audionya belum cukup agresif."
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Kenapa duri bandeng presto bisa lunak?",
+  "topic": "A stovetop pressure cooker (panci presto). In an open pot water cannot get hotter than 100 °C. The sealed lid traps the steam, the pressure rises to about 1 kg/cm² (about 1 bar gauge, what Indonesian listings quote) and water then boils at about 120 °C. At that temperature bandeng (milkfish) bones soften in about 60-90 minutes (UGM and Undip studies use 60-90 min); without pressure it takes many hours. The weight (pressure regulator, 'pemberat') on the vent pipe lifts at the set pressure and vents the excess steam with a hiss (pssst); if the vent clogs, a spring safety valve opens instead; a 'safety cover lock' pin rises by itself under pressure and keeps the lid locked. The film tells viewers to check for these three safety features before buying and never to force the lid open; the last line loops into the first ('Kalau nggak dikunci… Bandeng dikukus biasa, durinya tetap keras').",
+  "voice": "Sadachbia",
+  "narrator": "One consistent narrator for the whole script: a fired-up young Indonesian guy explaining science on TikTok, energetic and punchy but never rushed, casual Jakarta tone, playful and curious, with a big sharp hiss on every 'pssst!'. Keep exactly the same voice, pitch, energy and mic distance from the first line to the last. Short, snappy pauses between sentences.",
+  "vocabulary": [
+    "presto",
+    "bandeng",
+    "pssst",
+    "pemberat",
+    "kolagen"
+  ],
+  "aliases": {
+    "satu setengah": "1,5",
+    "psst": "pssst",
+    "pst": "pssst"
+  },
+  "pauseMarkup": {
+    "... pssst!": " <short pause> pssst!"
+  },
+  "pauses": {
+    "sentence": 0.3,
+    "comma": 0.2,
+    "inner": 0.1,
+    "before": {
+      "pssst": 0.35
+    },
+    "after": {
+      "bisa": 0.12
+    },
+    "hold": {
+      "pssst": 0.5
+    },
+    "sound": "pssst!"
+  },
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Bandeng dikukus biasa, durinya tetap keras. Masuk presto... pssst! Durinya lunak.",
+      "caption": "Bandeng dikukus biasa, durinya tetap keras. Masuk presto… pssst! Durinya lunak."
+    },
+    {
+      "id": "b1",
+      "tts": "Kok bisa? Kita bedah panci presto.",
+      "caption": "Kok bisa? Kita bedah panci presto."
+    },
+    {
+      "id": "b2",
+      "tts": "Di panci biasa, air mentok di seratus derajat.",
+      "caption": "Di panci biasa, air mentok di 100 °C."
+    },
+    {
+      "id": "b3",
+      "tts": "Presto ditutup rapat. Uap terkurung, tekanan naik, titik didih ikut naik: sekitar seratus dua puluh derajat.",
+      "caption": "Presto ditutup rapat. Uap terkurung, tekanan naik, titik didih ikut naik: sekitar 120 °C."
+    },
+    {
+      "id": "b4",
+      "tts": "Dua puluh derajat lebih panas bikin kolagen di durinya larut: lunak dalam sekitar satu setengah jam. Di panci biasa? Berjam-jam.",
+      "caption": "20 °C lebih panas bikin kolagen di durinya larut: lunak dalam sekitar 1,5 jam. Di panci biasa? Berjam-jam."
+    },
+    {
+      "id": "b5",
+      "tts": "Tekanannya dijaga pemberat ini. Lewat batas, pemberatnya terangkat... pssst! Uap lebihnya dibuang.",
+      "caption": "Tekanannya dijaga pemberat ini. Lewat batas, pemberatnya terangkat… pssst! Uap lebihnya dibuang."
+    },
+    {
+      "id": "b6",
+      "tts": "Kalau lubangnya mampet, katup pengaman yang buka. Selama bertekanan, pengunci tutupnya naik: tutup nggak bisa dibuka.",
+      "caption": "Kalau lubangnya mampet, katup pengaman yang buka. Selama bertekanan, pengunci tutupnya naik: tutup nggak bisa dibuka."
+    },
+    {
+      "id": "b7",
+      "tts": "Sebelum beli presto, cek tiga pengaman ini. Dan jangan pernah paksa buka tutupnya.",
+      "caption": "Sebelum beli presto, cek 3 pengaman ini. Dan jangan pernah paksa buka tutupnya."
+    },
+    {
+      "id": "b8",
+      "tts": "Bukan sulap, cuma uap yang dikunci. Kalau nggak dikunci...",
+      "caption": "Bukan sulap, cuma uap yang dikunci. Kalau nggak dikunci…"
+    }
+  ]
+}

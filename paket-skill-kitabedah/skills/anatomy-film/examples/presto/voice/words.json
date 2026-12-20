@@ -1,0 +1,636 @@
+{
+ "b0": {
+  "file": "vo-b0.wav",
+  "offset": 0.0,
+  "duration": 6.73,
+  "words": [
+   {
+    "word": "Bandeng",
+    "start": 0.4,
+    "end": 0.9
+   },
+   {
+    "word": "dikukus",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "word": "biasa",
+    "start": 1.2,
+    "end": 1.8
+   },
+   {
+    "word": "durinya",
+    "start": 2.0,
+    "end": 2.6
+   },
+   {
+    "word": "tetap",
+    "start": 2.7,
+    "end": 2.9
+   },
+   {
+    "word": "keras.",
+    "start": 2.9,
+    "end": 3.5
+   },
+   {
+    "word": "Masuk",
+    "start": 3.6,
+    "end": 3.9
+   },
+   {
+    "word": "presto,",
+    "start": 3.9,
+    "end": 4.4
+   },
+   {
+    "word": "pssst!",
+    "start": 4.74,
+    "end": 5.32
+   },
+   {
+    "word": "durinya",
+    "start": 5.9,
+    "end": 6.3
+   },
+   {
+    "word": "lunak.",
+    "start": 6.3,
+    "end": 6.7
+   }
+  ],
+  "heard": "Bandeng dikukus biasa durinya tetap keras. Masuk presto, pssst! durinya lunak.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b1": {
+  "file": "vo-b1.wav",
+  "offset": 6.73,
+  "duration": 2.04,
+  "words": [
+   {
+    "word": "Kok",
+    "start": 0.0,
+    "end": 0.17
+   },
+   {
+    "word": "bisa?",
+    "start": 0.17,
+    "end": 0.57
+   },
+   {
+    "word": "Kita",
+    "start": 0.57,
+    "end": 0.87
+   },
+   {
+    "word": "bedah",
+    "start": 0.87,
+    "end": 1.27
+   },
+   {
+    "word": "panci",
+    "start": 1.27,
+    "end": 1.47
+   },
+   {
+    "word": "presto.",
+    "start": 1.47,
+    "end": 1.97
+   }
+  ],
+  "heard": "Kok bisa? Kita bedah panci presto.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b2": {
+  "file": "vo-b2.wav",
+  "offset": 8.77,
+  "duration": 2.88,
+  "words": [
+   {
+    "word": "Di",
+    "start": 0.13,
+    "end": 0.23
+   },
+   {
+    "word": "panci",
+    "start": 0.23,
+    "end": 0.53
+   },
+   {
+    "word": "biasa,",
+    "start": 0.53,
+    "end": 1.03
+   },
+   {
+    "word": "air",
+    "start": 1.13,
+    "end": 1.43
+   },
+   {
+    "word": "mentok",
+    "start": 1.43,
+    "end": 1.73
+   },
+   {
+    "word": "di",
+    "start": 1.73,
+    "end": 1.83
+   },
+   {
+    "word": "100",
+    "start": 1.83,
+    "end": 2.23
+   },
+   {
+    "word": "derajat.",
+    "start": 2.23,
+    "end": 2.83
+   }
+  ],
+  "heard": "Di panci biasa, air mentok di 100 derajat.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b3": {
+  "file": "vo-b3.wav",
+  "offset": 11.65,
+  "duration": 5.97,
+  "words": [
+   {
+    "word": "Presto",
+    "start": 0.05,
+    "end": 0.45
+   },
+   {
+    "word": "ditutup",
+    "start": 0.45,
+    "end": 0.75
+   },
+   {
+    "word": "rapat,",
+    "start": 0.75,
+    "end": 1.25
+   },
+   {
+    "word": "uap",
+    "start": 1.25,
+    "end": 1.55
+   },
+   {
+    "word": "terkurung,",
+    "start": 1.55,
+    "end": 2.15
+   },
+   {
+    "word": "tekanan",
+    "start": 2.25,
+    "end": 2.75
+   },
+   {
+    "word": "naik,",
+    "start": 2.75,
+    "end": 3.05
+   },
+   {
+    "word": "titik",
+    "start": 3.05,
+    "end": 3.35
+   },
+   {
+    "word": "didih",
+    "start": 3.35,
+    "end": 3.65
+   },
+   {
+    "word": "ikut",
+    "start": 3.65,
+    "end": 3.85
+   },
+   {
+    "word": "naik",
+    "start": 3.85,
+    "end": 4.15
+   },
+   {
+    "word": "sekitar",
+    "start": 4.15,
+    "end": 4.75
+   },
+   {
+    "word": "120",
+    "start": 4.75,
+    "end": 5.35
+   },
+   {
+    "word": "derajat.",
+    "start": 5.35,
+    "end": 5.95
+   }
+  ],
+  "heard": "Presto ditutup rapat, uap terkurung, tekanan naik, titik didih ikut naik sekitar 120 derajat.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b4": {
+  "file": "vo-b4.wav",
+  "offset": 17.62,
+  "duration": 7.08,
+  "words": [
+   {
+    "word": "20",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "word": "derajat",
+    "start": 0.38,
+    "end": 0.78
+   },
+   {
+    "word": "lebih",
+    "start": 0.78,
+    "end": 0.98
+   },
+   {
+    "word": "panas",
+    "start": 0.98,
+    "end": 1.48
+   },
+   {
+    "word": "bikin",
+    "start": 1.48,
+    "end": 1.68
+   },
+   {
+    "word": "kolagen",
+    "start": 1.68,
+    "end": 2.18
+   },
+   {
+    "word": "di",
+    "start": 2.18,
+    "end": 2.18
+   },
+   {
+    "word": "durinya",
+    "start": 2.18,
+    "end": 2.58
+   },
+   {
+    "word": "larut",
+    "start": 2.58,
+    "end": 2.98
+   },
+   {
+    "word": "lunak",
+    "start": 2.98,
+    "end": 3.38
+   },
+   {
+    "word": "dalam",
+    "start": 3.38,
+    "end": 3.68
+   },
+   {
+    "word": "sekitar",
+    "start": 3.68,
+    "end": 4.18
+   },
+   {
+    "word": "1,5",
+    "start": 4.18,
+    "end": 4.78
+   },
+   {
+    "word": "jam.",
+    "start": 4.78,
+    "end": 5.18
+   },
+   {
+    "word": "Di",
+    "start": 5.38,
+    "end": 5.48
+   },
+   {
+    "word": "panci",
+    "start": 5.48,
+    "end": 5.68
+   },
+   {
+    "word": "biasa",
+    "start": 5.68,
+    "end": 6.08
+   },
+   {
+    "word": "berjam-jam",
+    "start": 6.18,
+    "end": 6.98
+   }
+  ],
+  "heard": "20 derajat lebih panas bikin kolagen di durinya larut lunak dalam sekitar 1,5 jam. Di panci biasa berjam-jam",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b5": {
+  "file": "vo-b5.wav",
+  "offset": 24.7,
+  "duration": 5.57,
+  "words": [
+   {
+    "word": "tekanannya",
+    "start": 0.0,
+    "end": 0.5
+   },
+   {
+    "word": "dijaga",
+    "start": 0.5,
+    "end": 0.8
+   },
+   {
+    "word": "pemberat",
+    "start": 0.8,
+    "end": 1.2
+   },
+   {
+    "word": "ini.",
+    "start": 1.2,
+    "end": 1.4
+   },
+   {
+    "word": "Lewat",
+    "start": 1.5,
+    "end": 1.8
+   },
+   {
+    "word": "batas",
+    "start": 1.8,
+    "end": 2.2
+   },
+   {
+    "word": "pemberatnya",
+    "start": 2.3,
+    "end": 2.8
+   },
+   {
+    "word": "terangkat,",
+    "start": 2.8,
+    "end": 3.3
+   },
+   {
+    "word": "pssst!",
+    "start": 3.48,
+    "end": 3.89
+   },
+   {
+    "word": "uap",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "word": "lebihnya",
+    "start": 4.6,
+    "end": 4.9
+   },
+   {
+    "word": "dibuang.",
+    "start": 4.9,
+    "end": 5.5
+   }
+  ],
+  "heard": "tekanannya dijaga pemberat ini. Lewat batas pemberatnya terangkat, pssst! uap lebihnya dibuang.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b6": {
+  "file": "vo-b6.wav",
+  "offset": 30.27,
+  "duration": 5.52,
+  "words": [
+   {
+    "word": "Kalau",
+    "start": 0.13,
+    "end": 0.33
+   },
+   {
+    "word": "lubangnya",
+    "start": 0.33,
+    "end": 0.63
+   },
+   {
+    "word": "mampet,",
+    "start": 0.63,
+    "end": 1.13
+   },
+   {
+    "word": "katup",
+    "start": 1.13,
+    "end": 1.33
+   },
+   {
+    "word": "pengaman",
+    "start": 1.33,
+    "end": 1.73
+   },
+   {
+    "word": "yang",
+    "start": 1.73,
+    "end": 1.83
+   },
+   {
+    "word": "buka.",
+    "start": 1.83,
+    "end": 2.13
+   },
+   {
+    "word": "Selama",
+    "start": 2.33,
+    "end": 2.63
+   },
+   {
+    "word": "bertekanan",
+    "start": 2.63,
+    "end": 3.43
+   },
+   {
+    "word": "pengunci",
+    "start": 3.43,
+    "end": 3.73
+   },
+   {
+    "word": "tutupnya",
+    "start": 3.73,
+    "end": 4.13
+   },
+   {
+    "word": "naik,",
+    "start": 4.13,
+    "end": 4.33
+   },
+   {
+    "word": "tutup",
+    "start": 4.33,
+    "end": 4.63
+   },
+   {
+    "word": "enggak",
+    "start": 4.63,
+    "end": 4.73
+   },
+   {
+    "word": "bisa",
+    "start": 4.73,
+    "end": 4.93
+   },
+   {
+    "word": "dibuka.",
+    "start": 4.93,
+    "end": 5.43
+   }
+  ],
+  "heard": "Kalau lubangnya mampet, katup pengaman yang buka. Selama bertekanan pengunci tutupnya naik, tutup enggak bisa dibuka.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b7": {
+  "file": "vo-b7.wav",
+  "offset": 35.79,
+  "duration": 4.15,
+  "words": [
+   {
+    "word": "Sebelum",
+    "start": 0.01,
+    "end": 0.31
+   },
+   {
+    "word": "beli",
+    "start": 0.31,
+    "end": 0.51
+   },
+   {
+    "word": "presto,",
+    "start": 0.51,
+    "end": 1.01
+   },
+   {
+    "word": "cek",
+    "start": 1.01,
+    "end": 1.31
+   },
+   {
+    "word": "tiga",
+    "start": 1.31,
+    "end": 1.51
+   },
+   {
+    "word": "pengaman",
+    "start": 1.51,
+    "end": 1.81
+   },
+   {
+    "word": "ini",
+    "start": 1.81,
+    "end": 2.11
+   },
+   {
+    "word": "dan",
+    "start": 2.21,
+    "end": 2.41
+   },
+   {
+    "word": "jangan",
+    "start": 2.41,
+    "end": 2.61
+   },
+   {
+    "word": "pernah",
+    "start": 2.61,
+    "end": 2.91
+   },
+   {
+    "word": "paksa",
+    "start": 2.91,
+    "end": 3.41
+   },
+   {
+    "word": "buka",
+    "start": 3.41,
+    "end": 3.61
+   },
+   {
+    "word": "tutupnya.",
+    "start": 3.61,
+    "end": 4.11
+   }
+  ],
+  "heard": "Sebelum beli presto, cek tiga pengaman ini dan jangan pernah paksa buka tutupnya.",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ },
+ "b8": {
+  "file": "vo-b8.wav",
+  "offset": 39.94,
+  "duration": 2.8999,
+  "words": [
+   {
+    "word": "Bukan",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "word": "sulap",
+    "start": 0.36,
+    "end": 0.66
+   },
+   {
+    "word": "cuma",
+    "start": 0.66,
+    "end": 0.96
+   },
+   {
+    "word": "uap",
+    "start": 0.96,
+    "end": 1.26
+   },
+   {
+    "word": "yang",
+    "start": 1.26,
+    "end": 1.36
+   },
+   {
+    "word": "dikunci.",
+    "start": 1.36,
+    "end": 1.86
+   },
+   {
+    "word": "Kalau",
+    "start": 2.06,
+    "end": 2.26
+   },
+   {
+    "word": "enggak",
+    "start": 2.26,
+    "end": 2.36
+   },
+   {
+    "word": "dikunci,",
+    "start": 2.36,
+    "end": 2.76
+   }
+  ],
+  "heard": "Bukan sulap cuma uap yang dikunci. Kalau enggak dikunci,",
+  "contiguous": true,
+  "take": "single/fast-1.wav",
+  "tempo": 1.0
+ }
+}

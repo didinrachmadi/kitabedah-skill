@@ -1,0 +1,43 @@
+/* Film-only looks. Focus ("this part, now") tints a part yellow like the caption highlight, on its surfaces
+   and its cut faces. */
+.film .mt-svg [data-on] .iso-shade[data-shade="0"]{fill:#e6c54a}
+.film .mt-svg [data-on] .iso-shade[data-shade="1"]{fill:#efd15c}
+.film .mt-svg [data-on] .iso-shade[data-shade="2"]{fill:#f6db74}
+.film .mt-svg [data-on] .iso-shade[data-shade="3"]{fill:#fbe48a}
+.film .mt-svg [data-on] .iso-top{fill:#fff1bd}
+.film .mt-svg [data-on] .mt-cut{fill:#f7d95e}
+.film .mt-svg [data-on] .mt-bore{fill:#d9b43c}
+.film .mt-svg [data-on] .iso-line{stroke:#141414}
+.film .mt-svg [data-part="belt"][data-on] .mt-belt-side{fill:#7a6418}
+.film .mt-svg [data-part="belt"][data-on] .mt-belt-out{fill:#9b7f1c}
+.film .mt-svg [data-part="belt"][data-on] .iso-line{stroke:#f2cf4a}
+.film .mt-svg [data-part="spring"][data-on] .mt-wire{stroke:#f6db74}
+/* Units keep their case (rpm, km/h). */
+.film [data-clock]{text-transform:none;font-size:16px;font-weight:800;letter-spacing:.02em;color:color-mix(in srgb,#f4f4f6 calc(var(--ink,0) * 100%),var(--anatomy-strong))}
+/* While the ratio is the point ("persis naik gigi"), the clock becomes a yellow badge like the caption highlight. */
+.film [data-clock][data-kind="ratio"]{font-size:18px;background:#ffe14d;color:#141414;padding:1px 7px;border-radius:7px}
+.film .mt-spin{stroke-width:2}
+/* Rings on the pulleys: the circle the belt rides, while its size is the point. */
+.film .mt-ring{fill:none;stroke:#ffe14d;stroke-width:3.2;stroke-linecap:round;filter:drop-shadow(0 0 1.5px #000a)}
+/* The side-view card of the slanted pulley halves. */
+.mt-card{position:absolute;left:50%;top:268px;width:372px;margin-left:-186px;padding:10px 12px 6px;border-radius:16px;background:#fbfbfcf2;box-shadow:0 8px 26px #00000038;opacity:0;z-index:3;pointer-events:none}
+.mt-card-title{font:800 13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6a6d74;margin:0 0 6px}
+.mt-card-svg{display:block;width:100%;height:auto;overflow:visible}
+.mt-card-axis{fill:none;stroke:#9aa0a8;stroke-width:1.4;stroke-dasharray:10 4 2 4}
+.mt-card-half{fill:#c9cdd3;stroke:#3a3d42;stroke-width:1.6;stroke-linejoin:round}
+.mt-card-mov{fill:#aab8c6}
+.mt-card-hatch{fill:url(#mt-card-hatch);stroke:none}
+.mt-card-hatch-line{stroke:#00000022;stroke-width:1.2}
+.mt-card-belt{fill:#2b2b2e;stroke:#ffe14d;stroke-width:2.4;stroke-linejoin:round}
+.mt-card-arrow{fill:none;stroke:#e5372f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.mt-card-label{font:800 17px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;fill:#3a3d42;text-anchor:middle}
+.mt-card-hot{fill:#e5372f;text-anchor:start}
+/* The hook's split screen: the bebek's pedal in an inset over the top half, chips naming both bikes. */
+.mt-inset{position:absolute;left:14px;right:14px;top:252px;height:168px;border-radius:18px;overflow:hidden;background:#f6f6f3;box-shadow:0 8px 24px #00000030;z-index:2;opacity:0;pointer-events:none}
+.mt-inset svg{width:100%;height:100%;display:block}
+.mt-chip{position:absolute;left:12px;top:10px;padding:6px 10px 5px;border-radius:999px;background:#141414e6;color:#fff;font:800 12px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:.1em}
+.mt-chip-matic{left:26px;top:432px;z-index:3;opacity:0}
+.mt-card-title{font-size:15px;letter-spacing:.08em;white-space:nowrap}
+.mt-card-label{font-size:26px;paint-order:stroke;stroke:#fbfbfc;stroke-width:6px;stroke-linejoin:round}
+/* The struck-out pedal pops on "pedal" (scaled about its own centre). */
+[data-ghost-pedal]{transform-box:fill-box;transform-origin:center}

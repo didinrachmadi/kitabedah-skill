@@ -1,0 +1,75 @@
+html.filming,html.filming body{margin:0;padding:0;overflow:hidden;background:var(--anatomy-card)}
+html.filming .iso-page{width:540px;margin:0}
+html.filming .iso{--anatomy-weight:1.1px}
+.film.iso-plate{position:relative;width:540px;height:960px;padding:0;box-shadow:none;background:var(--anatomy-card);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif}
+
+/* Safe zones for 1080×1920 Reels/TikTok, in CSS px at 2×: nothing above 84 (status bar, tabs),
+   nothing below ~725 (handle, caption, audio), nothing right of ~470 between 480 and 860 (action rail). */
+.film-top{position:absolute;left:30px;right:30px;top:90px}
+.film-title{margin:0;font-weight:800;font-size:31px;line-height:1.13;letter-spacing:-.015em;color:var(--anatomy-strong);text-wrap:balance;min-height:70px}
+.film-title em{font-style:normal;color:var(--anatomy-red)}
+
+.film-readout{position:absolute;left:30px;right:56px;top:172px;height:50px;display:flex;align-items:center;gap:12px}
+.film-temp{--t-hot:0;min-width:138px;font:600 38px/1 var(--anatomy-mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:color-mix(in srgb,#f2461c calc(var(--t-hot) * 100%),var(--anatomy-strong))}
+.film-temp small{font-size:17px;margin-left:4px;color:var(--anatomy-muted);letter-spacing:0}
+.film-spark{width:180px;height:52px;flex:none;overflow:visible}
+.spark-base{stroke:var(--anatomy-faint);stroke-width:1;fill:none}
+.spark-guide{stroke:#c9c9cc;stroke-width:1;stroke-dasharray:2 2.5;fill:none}
+.spark-guide.on{stroke:var(--anatomy-red);stroke-dasharray:none;stroke-width:1.4}
+.spark-label{font:700 13px/1 var(--anatomy-mono);fill:var(--anatomy-muted)}
+.spark-label.on{fill:var(--anatomy-red)}
+.spark-line{fill:none;stroke:var(--anatomy-strong);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.spark-dot{fill:var(--anatomy-mid);stroke:var(--anatomy-card);stroke-width:1.4}
+.spark-dot[data-mode="cook"]{fill:var(--anatomy-red)}
+.spark-dot[data-mode="warm"]{fill:var(--anatomy-green)}
+.film-meta{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font:600 13px/1 var(--anatomy-mono);color:var(--anatomy-text);letter-spacing:.08em;text-transform:uppercase}
+.film-mode{padding:7px 11px 6px;border-radius:999px;color:#fff;font-weight:700;letter-spacing:.1em}
+.film-mode[data-mode="cook"]{background:var(--anatomy-red)}
+.film-mode[data-mode="warm"]{background:var(--anatomy-green)}
+.film-mode[data-mode="idle"]{background:var(--anatomy-mid)}
+
+.film-stage{position:absolute;left:0;top:228px;width:540px;height:420px}
+.film-stage .mc-svg{width:540px;height:420px;overflow:hidden}
+.film-stage::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#ffffff 0,#ffffffcc 30%,#ffffff00 70%);opacity:calc(var(--flash,0) * .5);pointer-events:none}
+.film-stamp{position:absolute;left:69%;top:22%;z-index:2;font:900 70px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ffe259;-webkit-text-stroke:7px #141414;paint-order:stroke fill;text-shadow:0 5px 0 #141414;opacity:0;transform:translate(-50%,-50%) rotate(-8deg);pointer-events:none;white-space:nowrap}
+
+.film-tag{position:absolute;left:0;top:0;z-index:2;font:800 15px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:.04em;color:#fff;padding:7px 10px 6px;border-radius:999px;opacity:0;white-space:nowrap;pointer-events:none;box-shadow:0 4px 12px #00000033}
+.film-tag[data-tag="magnet"]{background:#2f5fe8}
+.film-tag[data-tag="ferrite"]{background:#2b2b30}
+.film-stamp[data-kind="info"]{color:#ffffff;-webkit-text-stroke:7px #1d47c9;text-shadow:0 5px 0 #1d47c9}
+.film-caption{position:absolute;left:54px;right:54px;top:592px;z-index:3;text-align:center}
+.film-line{display:none;font-weight:800;font-size:27px;line-height:1.5;letter-spacing:-.01em;text-wrap:balance}
+.film-line.show{display:block}
+.film-pill{color:#8f8f96;background:#141414eb;border-radius:12px;padding:3px 12px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;box-shadow:0 6px 18px #00000026}
+.film-word{border-radius:6px;padding:0 3px;margin:0 -3px;transition:none}
+.film-word.past{color:#ffffff}
+.film-word.on{color:#141414;background:#ffe259;box-shadow:0 0 0 2px #ffe259}
+.film-end{position:absolute;left:0;right:0;top:176px;display:flex;justify-content:center;opacity:0;pointer-events:none;z-index:2}
+.film-end::before{content:"Mau dibedah apa lagi? Tulis di komentar ↓";font-weight:700;font-size:18px;color:#fff;background:#141414;border-radius:999px;padding:10px 16px;box-shadow:0 6px 18px #00000033}
+
+/* The film colours the two parts the story is about: a blue magnet and a dark ferrite that glows as it heats. */
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-fill{fill:#3f6ff0}
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-top{fill:#7c9dff;stroke:#7c9dff}
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-shade[data-shade="0"]{fill:#2a52c9;stroke:#2a52c9}
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-shade[data-shade="1"]{fill:#3160dc;stroke:#3160dc}
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-shade[data-shade="2"]{fill:#3a6aea;stroke:#3a6aea}
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-shade[data-shade="3"]{fill:#4d7bf4;stroke:#4d7bf4}
+.film.iso-plate .mc-svg [data-part="magnet"] .iso-line{stroke:#10287a}
+.film.iso-plate .mc-svg{--ferrite-hot:calc(var(--hot,0) * 70%)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-fill{fill:color-mix(in srgb,#ff6a1f var(--ferrite-hot),#4b4b52)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-top{fill:color-mix(in srgb,#ff9a4a var(--ferrite-hot),#6e6e78);stroke:color-mix(in srgb,#ff9a4a var(--ferrite-hot),#6e6e78)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-shade[data-shade="0"]{fill:color-mix(in srgb,#e2470f var(--ferrite-hot),#36363c);stroke:color-mix(in srgb,#e2470f var(--ferrite-hot),#36363c)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-shade[data-shade="1"]{fill:color-mix(in srgb,#ee5514 var(--ferrite-hot),#3d3d43);stroke:color-mix(in srgb,#ee5514 var(--ferrite-hot),#3d3d43)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-shade[data-shade="2"]{fill:color-mix(in srgb,#f86219 var(--ferrite-hot),#45454b);stroke:color-mix(in srgb,#f86219 var(--ferrite-hot),#45454b)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-shade[data-shade="3"]{fill:color-mix(in srgb,#ff7424 var(--ferrite-hot),#505058);stroke:color-mix(in srgb,#ff7424 var(--ferrite-hot),#505058)}
+.film.iso-plate .mc-svg [data-part="ferrite"] .iso-line{stroke:#18181c}
+
+/* Focus: the part being named is tinted the caption's yellow. */
+.film .mc-svg [data-on] .mc-cut{fill:#fde68f}
+.film .mc-svg [data-on] .iso-top{fill:#fff1bd}
+.film .mc-svg [data-on] .iso-shade{fill:#f7dc78}
+.film .mc-svg [data-on] .iso-fill{fill:#fbe48a}
+.film .mc-svg [data-part="spring"][data-on] .iso-line{stroke:#f08a24;stroke-width:1.9px}
+.film.iso-plate .mc-svg [data-part="magnet"][data-on] .iso-line,.film.iso-plate .mc-svg [data-part="ferrite"][data-on] .iso-line{stroke:#000;stroke-width:1.6px}
+.film .mc-hot{opacity:calc(var(--hot,0) * .72)}
+.film.iso-plate .mc-svg [data-part="ferrite"]{filter:drop-shadow(0 0 calc(var(--hot,0) * 6px) rgba(255,104,28,calc(var(--hot,0) * .95)))}

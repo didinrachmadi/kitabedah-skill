@@ -1,0 +1,54 @@
+{
+ "audio_notes": "Voiceover delivery is clean, natural, and well-enunciated. However, sound design and foley are anemic: boiling water at 00:18 is barely audible, the mechanical 'klik' sounds at 00:00 and 00:36 lack low-end mechanical weight and tactile crunch, and the reverse whoosh at 00:01 feels synthetic.",
+ "clarity_issues": [
+  "00:25-00:32: 'Ferit' and 'Titik Curie' are introduced as academic jargon without an intuitive Indonesian analogy (e.g., 'magnet sementara yang lepas pas kepanasan').",
+  "00:34-00:37: The mechanical lever linkage (jungkat-jungkit tuas) to the external switch happens too fast and at too wide an angle for casual viewers to connect the dropped magnet to the outer switch popping up.",
+  "00:18-00:24: The 100 °C boiling plateau is scientifically sound but relies on viewers squinting at the small top telemetry graph rather than seeing vigorous bubbling water cap the temperature."
+ ],
+ "climax_notes": "The climax at 00:34-00:36 falls flat. Instead of a dramatic, visceral release when reaching 103 °C, it merely displays a flat 2D cartoon 'KLIK!' graphic and a weak stock click SFX. It lacks dynamic camera shake, punch-in macro zoom, heavy mechanical snap audio, and thermal glow visualization.",
+ "dead_moments": [
+  "00:02-00:07 (5s): Reverse countdown animation ('Mundur Menit 24 -> Menit 0') halts narrative momentum right after the hook.",
+  "00:11-00:16 (5s): Slow pan across the lever arm while heating from 29.5 °C to 48 °C with static visual interest.",
+  "00:39-00:42 (3s): Static outro card lingering on 'Bukan timer. Fisika.' and CTA, encouraging viewers to swipe away early."
+ ],
+ "ending_loop_notes": "At 00:39-00:42, the video lingers on a static rice cooker with a CTA pill. There is no seamless sentence or audio bridge back to the opening hook ('Itu fisika...'). It hard-stops and jumps jarringly back to the interior cutaway upon loop.",
+ "fixed_from_last_time": [
+  {
+   "addressed": false,
+   "change": "1. Overhaul the Hook (00:00-00:03)",
+   "note": "Still opens on a sterile 3D CAD schematic with a generic cartoon 'KLIK!' pop and confusing reverse countdown (00:02-00:06). Lacks tactile real-life switch press, steaming rice, and high-contrast hook copy ('Nasi matang TANPA timer & TANPA komputer?!')."
+  },
+  {
+   "addressed": false,
+   "change": "2. Dramatize the Climax at 00:35",
+   "note": "Climax remains underwhelming. Merely added a flat cartoon 'KLIK!' sticker. Missing dynamic camera shake, punch-in macro zoom, heavy metallic snap audio, and red/orange thermal glow at 103 °C."
+  },
+  {
+   "addressed": false,
+   "change": "3. Cut Dead Weight & Compress to 32-35 Seconds",
+   "note": "Runtime is still ~42 seconds. The 5-second reverse countdown lull (00:02-00:07) and the 3-second static outro (00:39-00:42) were kept, dragging down retention."
+  },
+  {
+   "addressed": false,
+   "change": "4. Open the Sensor Capsule & Simplify Physics",
+   "note": "Partially addressed visually: sensor housing was opened revealing magnet, ferrite disc, and magnetic flux arcs. However, the script failed to simplify physics into everyday street terms ('magnet sementara yang lepas pas kepanasan'), still relying on textbook terms ('ferit', 'titik Curie')."
+  },
+  {
+   "addressed": false,
+   "change": "5. Elevate Safe Zones & Subtitle Contrast",
+   "note": "Top telemetry is well placed, but bottom subtitles remain low in the TikTok/Reels UI dead zone without protective dark pill backdrops. Only the final CTA received a dark pill."
+  }
+ ],
+ "hook_notes": "00:00-00:02 opens directly on a sterile 3D CAD cutaway with a cartoon 'KLIK!' graphic pop. There is no real-world finger pressing the button, no steaming rice, and the copy ('Tanpa timer, tanpa chip...') is passive. The reverse countdown at 00:02-00:05 completely kills initial curiosity.",
+ "hook_score": 4,
+ "legibility": "Top telemetry (temperature, mini-graph, status badge) is crisp and well-placed. However, primary subtitles sit low (~bottom 20%) directly in the TikTok/Instagram Reels overlay zone (captions, audio marquee, interaction buttons) without protective dark pill backgrounds.",
+ "overall_score": 5,
+ "top_changes": [
+  "Replace 00:00-00:03 with real-life tactile footage: macro shot of a thumb pressing a real rice cooker switch with steaming hot rice and punchy text: 'Nasi matang TANPA timer & TANPA komputer?!'.",
+  "Cut the 00:02-00:07 rewind countdown and condense total video runtime from 42s down to a tight 30-33s.",
+  "Explode the 00:35 climax: add camera shake, sudden macro punch-in, thermal orange glow on the sensor, and heavy metallic snap sound design.",
+  "Raise subtitles 150px into the vertical safe zone and add semi-transparent dark pill backdrops behind words for maximum legibility.",
+  "Create a seamless infinite loop: edit the outro so the narrator's last line ('Itu fisika...') grammatically flows straight into the opening hook."
+ ],
+ "virality_estimate": "25K – 60K views on TikTok / Instagram Reels. While 3D animation quality is respectable, the weak CAD opening, 5-second rewind lull, and flat climax will cause early drop-offs before hitting algorithmic scale."
+}

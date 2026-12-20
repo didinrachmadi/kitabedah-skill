@@ -1,0 +1,12 @@
+{
+  "name": "anatomy-studio",
+  "description": "Anatomy Studio: Claude Code skills for cut-open explainer videos.",
+  "owner": { "name": "kitabedah" },
+  "plugins": [
+    {
+      "name": "anatomy-studio",
+      "source": "./",
+      "description": "formula-film, anatomy-film and anatomy: research, draw, narrate, render and critique short vertical videos."
+    }
+  ]
+}

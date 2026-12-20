@@ -1,0 +1,23 @@
+/* Film-only looks for the presto. Focus ("this part, now") tints a part yellow like the caption highlight,
+   on its turned surfaces and on its cut faces. The fish and its bones keep their own colours. */
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .iso-shade[data-shade="0"]{fill:#e6c54a}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .iso-shade[data-shade="1"]{fill:#efd15c}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .iso-shade[data-shade="2"]{fill:#f6db74}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .iso-shade[data-shade="3"]{fill:#fbe48a}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .iso-top{fill:#fff1bd}
+.film .pr-svg [data-on] .pr-cut{fill:#f7d95e}
+/* The lock pin's red cap stays red under focus: it is the signal. */
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .mat-red .iso-shade[data-shade="0"]{fill:#b8261d}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .mat-red .iso-shade[data-shade="1"]{fill:#cc3024}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .mat-red .iso-shade[data-shade="2"]{fill:#dc3c2e}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .mat-red .iso-shade[data-shade="3"]{fill:#e9503f}
+.film .pr-svg [data-on]:not([data-part="bones"]):not([data-part="fish"]) .mat-red .iso-top{fill:#f2685a}
+.film .pr-svg [data-on] .iso-line{stroke:#141414}
+.film .pr-svg [data-part="bones"][data-on] .pr-bone-edge{stroke:#141414}
+/* A pass stamp for the product beat. */
+.film-stamp[data-kind="pass"]{color:#ffffff;-webkit-text-stroke:7px #1f8a4c;text-shadow:0 5px 0 #1f8a4c}
+/* Units keep their case (kg/cm², menit); the pressure is a hero number here, so it reads bigger. */
+.film [data-clock]{text-transform:none;font-size:17px;font-weight:800;letter-spacing:.02em;color:color-mix(in srgb,#f4f4f6 calc(var(--ink,0) * 100%),var(--anatomy-strong))}
+/* Steam reads at full-object zoom too. */
+.film .pr-steam-dot{opacity:.6}
+.film .pr-wisp{stroke:#93a4b0}

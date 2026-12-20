@@ -1,0 +1,59 @@
+{
+ "audio_notes": "Voiceover is clear, clean, and audible over the background track with consistent leveling. However, the delivery sounds like a synthetic TTS narrator, lacking human colloquial punch and dynamic inflection. SFX are sparse: while the 'cetek, cetek' at 00:02 and scooter rev at 00:06 are present, the video misses key mechanical foley (roller clacking at 00:20, belt whoosh at 00:32, and the critical bebek vs matic stepped revs audio contrast at 00:36-00:38). BGM is generic corporate lo-fi that fails to build hype during the mechanical shift to top gear.",
+ "clarity_issues": [
+  "00:18-00:24: The centrifugal roller action ('6 roller di puli depan makin kelempar ke luar') explains the outward fling well, but the mechanical ramp wedge mechanism forcing the movable sheave inward is slightly hard to follow in 2D for someone with zero engineering background.",
+  "00:25-00:27: The side-view inset diagram ('PULI DEPAN, DILIHAT DARI SAMPING') introduces critical geometry (slanted face wedging the belt upward), but the micro-labels ('diam', 'digeser roller', 'belt naik') are too tiny to digest in 2 seconds on a phone.",
+  "00:28-00:31: The tension transfer to the rear pulley ('Belt nggak bisa molor... per-nya ngalah') happens very quickly; ordinary viewers may miss how belt tension overcomes the rear spring to force the belt inward without an explicit force arrow.",
+  "00:03-00:41 (Top-right HUD): The RPM and km/h telemetry line ('1.700 rpm', '6.500 rpm', 'GAS POL') is too small and technical for casual viewers to connect with the concept of holding RPM while gaining speed."
+ ],
+ "climax_notes": "At 00:32-00:35 ('Depan besar, belakang kecil: gigi atas / kayak gigi 4 buat ngebut'), the video reaches its scientific breakthrough where the CVT ratio shifts to overdrive (0.82:1). Currently, this moment is visually flat: the camera remains completely static on the cutaway diagram with subtle yellow highlight rings and a badge. It lacks kinetic drama—there is no camera zoom punch, speed lines, high-frequency motion blur, or whoosh SFX to make the shift to high speed visceral and satisfying.",
+ "dead_moments": [
+  "00:00-00:03: Lingering on the bebek foot pedal animation for 3 full seconds before introducing the matic scooter creates unnecessary cognitive drag in the crucial opening window.",
+  "00:09-00:13: Explaining the basic CVT architecture ('Di dalamnya ada dua puli, disambung belt...') has static text labels and very little visual animation, causing a brief mid-intro lull.",
+  "00:37-00:41: The scooter riding animation holds on the same repeating road loop for over 4 seconds while the narrator finishes the conclusion, losing kinetic momentum before the loop."
+ ],
+ "ending_loop_notes": "At 00:41-00:42, the script cleanly sets up the infinite loop: 'Giginya pindah sendiri. Beda sama... [cut to 00:00] ...motor bebek: oper gigi pakai kaki.' While the textual syntax is correct, the technical execution has an abrupt audio gap and visual hard-cut from the scooter back to the foot pedal without a whip-pan, match cut, or crossfaded engine audio bridge, making the loop feel disjointed rather than frictionless.",
+ "fixed_from_last_time": [
+  {
+   "addressed": false,
+   "change": "Fix the glaring on-screen text typo at 00:28: Change 'Belt nggak bisa motor:' to 'Belt nggak bisa molor:'.",
+   "note": "The top on-screen headline at 00:28-00:31 still reads 'Belt nggak motor: di belakang turun' (missing 'bisa' and still using 'motor' instead of 'molor'), even though the voiceover and subtitle say 'molor'."
+  },
+  {
+   "addressed": false,
+   "change": "Add the stepped revs soundbite contrast at 00:36-00:38 ('ngeeng-cetek-ngeeng' vs matic 'ngeeeeeeeeng') so the auditory payoff clicks instantly.",
+   "note": "Not added. The audio only features the monotone scooter engine hum; there is no stepped bebek revs soundbite ('ngeeng-cetek-ngeeng') to contrast against the matic engine holding RPM."
+  },
+  {
+   "addressed": false,
+   "change": "Anchor the 00:00-00:02 hook with an actual Honda BeAT silhouette / split-screen instead of just showing a bebek foot.",
+   "note": "Not addressed. The first 2 seconds (00:00-00:02) still exclusively show the close-up illustration of the motor bebek foot pressing the gear pedal. The scooter is not shown until 00:03."
+  },
+  {
+   "addressed": false,
+   "change": "Level the voiceover takes and EQ: uniform energy/pitch from 00:00 to 00:42, and update the spoken line at 00:30 to explicitly say 'ngelawan per CVT'.",
+   "note": "The voiceover EQ and volume are uniform throughout (TTS generation), but the script at 00:30 was not updated; it still speaks 'Per-nya ngalah' instead of explicitly saying 'ngelawan per CVT'."
+  },
+  {
+   "addressed": false,
+   "change": "Add dynamic kinetic impact to the 00:32 climax (camera zoom, speed lines, whoosh SFX) to make the shift to top speed feel visceral.",
+   "note": "Not addressed. The transition at 00:32 remains static on the CVT diagram without camera push-in, speed streaks, screen shake, or whoosh sound design."
+  }
+ ],
+ "flow_notes": "The didactic progression is logically sound: Problem statement (no pedal) -> Architecture (2 pulleys + belt) -> Low gear takeoff (2.52:1) -> Centrifugal rollers expand -> Slanted face forces belt out -> Rear spring yields (0.82:1 overdrive) -> Real-world symptom (engine holds RPM while accelerating) -> Seamless loop. The narrative thread holds together well, though the sudden jump from the 2D side cross-section at 00:25 back to the 3D isometric CVT at 00:28 causes a slight visual disconnect.",
+ "hook_notes": "The hook opens with the question 'Kok motor matic nggak pernah oper gigi?', but visually pairs it solely with an isolated sneaker stepping on an underbone pedal ('Cetek, cetek'). For fast-scrolling Indonesian viewers on TikTok/Reels, seeing an old bebek pedal for the first 2 seconds fails to deliver the promised subject (Honda BeAT/matic). Without an instant split-screen or side-by-side comparison in the first second, viewers are likely to swipe away before the scooter even appears at 00:03.",
+ "hook_score": 5,
+ "legibility": "The main hook title at the top left is well-positioned and clear. However, several elements fail vertical short-form standards: (1) At 00:25, the callout box ('PULI DEPAN, DILIHAT DARI SAMPING') has text labels ('diam', 'digeser roller', 'belt naik') that are far too small for mobile screens. (2) At 00:28, the top title still contains the typo 'Belt nggak motor: di belakang turun'. (3) The top-right telemetry HUD ('1.700 rpm', 'GAS POL') is tiny and sits dangerously close to the platform top right and edge margins. (4) Bottom subtitles ('Beda sama...', 'Gigi 2', 'tanpa cetek') sit slightly low in the bottom UI danger zone where platform usernames, captions, and audio titles overlay.",
+ "narrator_notes": "The narration sounds like ONE uniform narrator from start to finish. Timbre, acoustic environment, speech rate, and EQ remain consistent across all 42 seconds, indicating a unified TTS voice profile. However, it lacks colloquial inflection and conversational punch, sounding somewhat clinical rather than like an engaging local creator.",
+ "narrator_uniform": true,
+ "overall_score": 6,
+ "pace": "just right",
+ "top_changes": [
+  "Fix the top headline typo at 00:28 from 'Belt nggak motor: di belakang turun' to 'Belt nggak bisa molor: di belakang turun'.",
+  "Insert the stepped revs audio contrast at 00:36-00:38: play a distinct 'ngeeeng - cetek - ngeeeng' bebek gear shift against the smooth continuous drone of the matic scooter to make the auditory symptom instantly tangible.",
+  "Rework the 00:00-00:02 hook into an instant split-screen: Bebek with busy foot shifting ('cetek-cetek') on the left vs Honda BeAT with red 'NO PEDAL' on the right, anchoring the core topic immediately.",
+  "Inject dynamic kinetic impact at the 00:32 climax ('≈ GIGI 4'): add a camera punch zoom, anime speed lines / motion blur, and a crisp whoosh SFX when shifting into overdrive.",
+  "Optimize safe zones and text scale: enlarge the diagram micro-text at 00:25, raise bottom subtitles by 80px out of the TikTok caption area, and pad the top-right telemetry away from edge icons."
+ ],
+ "virality_estimate": "40,000 - 120,000 views on Indonesian TikTok/Reels. The topic has strong organic appeal because nearly every Indonesian household owns a BeAT, Scoopy, or Mio, but the slow foot-only hook in the first 2 seconds, lack of punchy audio contrast, and diagrammatic climax limit retention and algorithmic push."
+}

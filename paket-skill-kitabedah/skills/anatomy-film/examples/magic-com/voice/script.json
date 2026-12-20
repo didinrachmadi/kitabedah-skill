@@ -1,0 +1,66 @@
+{
+  "title": "Kok magic com tahu nasinya sudah matang?",
+  "note": "tts is what the voice reads (spelled the way Indonesians say it); caption is what appears on screen.",
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Kamu pasti kenal bunyi ini.",
+      "caption": "Kamu pasti kenal bunyi ini."
+    },
+    {
+      "id": "b1",
+      "tts": "Mejikom biasa nggak punya taimer, nggak punya cip. Tapi selalu tahu kapan nasimu matang. Kok bisa?",
+      "caption": "Magic com biasa nggak punya timer, nggak punya chip. Tapi selalu tahu kapan nasimu matang. Kok bisa?"
+    },
+    {
+      "id": "b2",
+      "tts": "Kita bedah. Di tengah pelat pemanasnya, ada sensor kecil yang menempel ke panci.",
+      "caption": "Kita bedah. Di tengah pelat pemanasnya, ada sensor kecil yang menempel ke panci."
+    },
+    {
+      "id": "b3",
+      "tts": "Saat tuas ditekan, magnet terdorong naik dan nempel ke sensor. Magnet inilah yang menahan tuas.",
+      "caption": "Saat tuas ditekan, magnet terdorong naik dan nempel ke sensor. Magnet inilah yang menahan tuas.",
+      "v2": {
+        "tts": "Saat tuas ditekan, magnet di bawah sensor terdorong naik dan menempel. Magnet inilah yang menahan tuas tetap di bawah.",
+        "caption": "Saat tuas ditekan, magnet di bawah sensor terdorong naik dan menempel. Magnet inilah yang menahan tuas tetap di bawah."
+      }
+    },
+    {
+      "id": "b4",
+      "tts": "Air mendidih. Kuncinya: selama masih ada air, suhunya mentok di sekitar seratus derajat.",
+      "caption": "Air mendidih. Kuncinya: selama masih ada air, suhunya mentok di sekitar 100 °C.",
+      "v2": {
+        "tts": "Air mulai mendidih. Dan ini kuncinya: selama masih ada air, suhunya mentok di sekitar seratus derajat.",
+        "caption": "Air mulai mendidih. Dan ini kuncinya: selama masih ada air, suhunya mentok di sekitar 100 °C."
+      }
+    },
+    {
+      "id": "b5",
+      "tts": "Begitu airnya habis terserap nasi, suhunya naik melewati seratus.",
+      "caption": "Begitu airnya habis terserap nasi, suhunya naik melewati 100."
+    },
+    {
+      "id": "b6",
+      "tts": "Magnet itu nempel ke ferit. Tapi ferit ini unik: kalau kepanasan, sekitar seratus tiga derajat, magnet nggak bisa nempel lagi.",
+      "caption": "Magnet itu nempel ke ferit. Tapi ferit ini unik: kalau kepanasan, sekitar 103 °C, magnet nggak bisa nempel lagi.",
+      "v2": {
+        "tts": "Magnet itu menempel ke ferit, bahan khusus di dalam sensor. Tapi di sekitar seratus tiga derajat, ferit kehilangan sifat magnetnya. Namanya titik Kuri.",
+        "caption": "Magnet itu menempel ke ferit, bahan khusus di dalam sensor. Tapi di sekitar 103 °C, ferit kehilangan sifat magnetnya. Namanya titik Curie."
+      }
+    },
+    {
+      "id": "b7",
+      "tts": "Magnet pun lepas, didorong pegas ke bawah... klik! Pemanas mati, lampu pindah ke hangat.",
+      "caption": "Magnet pun lepas, didorong pegas ke bawah… klik! Pemanas mati, lampu pindah ke hangat."
+    },
+    {
+      "id": "b8",
+      "tts": "Jadi bunyi klik itu bukan taimer. Itu fisika. Mau dibedah apa lagi? Tulis di komentar.",
+      "caption": "Jadi bunyi klik itu bukan timer. Itu fisika.",
+      "caption_full": "Jadi bunyi klik itu bukan timer. Itu fisika. Mau dibedah apa lagi? Tulis di komentar.",
+      "tts_full": "Jadi bunyi klik itu bukan taimer. Itu fisika. Mau dibedah apa lagi? Tulis di komentar.",
+      "note": "spoken outro trimmed after 'fisika.'; the comment prompt is on screen only"
+    }
+  ]
+}

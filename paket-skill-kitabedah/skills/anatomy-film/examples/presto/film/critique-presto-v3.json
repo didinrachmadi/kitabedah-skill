@@ -1,0 +1,56 @@
+{
+ "audio_notes": "The audio mix is clean, balanced, and punchy. The voiceover is crisp and intelligible with no harsh sibilance or room reverb. Sound design (the burner whoosh, pressure gauge clicks, and the sharp 'pssst' steam vents at 00:05, 00:28, and 00:32) is well-timed and emphasizes visual actions without drowning out the dialogue.",
+ "clarity_issues": [
+  "At 00:18–00:20, 'bikin kolagen di durinya larut' is scientifically accurate, but lay viewers often don't realize fish bones are bound by collagen matrix; clarifying that collagen is the 'lem perekat tulang' that melts into gelatin at 120 °C would make the core science click faster.",
+  "At 00:07, resetting the scene back to an open pot at 100 °C after showing the presto cooker reach 120 °C creates a slight temporal whiplash that could briefly confuse viewers if they glance away."
+ ],
+ "climax_notes": "The climax peaks at 00:30–00:32 with the 'MAMPET!' emergency valve activation. Given the pervasive fear of exploding pressure cookers among Indonesian households, staging a clogged main vent with rising pressure (128 °C, 1.5 kg/cm²) followed by the spring valve discharging steam provides strong narrative tension and immediate relief.",
+ "dead_moments": [
+  "00:19–00:22: The 3-second stretch where the fish rests on the rack while small bubble particles indicate collagen dissolution feels visually static compared to the snappy cuts in the rest of the video.",
+  "00:36–00:38: The 3-item checklist overlay lingers slightly longer than necessary before transitioning to the warning about forcing the lid open."
+ ],
+ "ending_loop_notes": "The loop transition is clean and grammatically seamless. Ending on 'Kalau nggak dikunci...' (00:41) rolls directly back into the opening hook 'Bandeng dikukus biasa, durinya tetap keras' (00:00) to form the complete thought 'Kalau nggak dikunci, bandeng dikukus biasa, durinya tetap keras.' Highly effective for TikTok/Reels rewatch rate.",
+ "fixed_from_last_time": [
+  {
+   "addressed": true,
+   "change": "Fix loop grammar: Reword the final phrase ('Makanya...') so it forms a coherent, continuous thought when flowing back into the opening hook line ('Bandeng dikukus biasa...').",
+   "note": "Addressed. The ending line is now 'Kalau nggak dikunci...' (00:41), creating an intuitive, grammatically continuous loop into 'Bandeng dikukus biasa, durinya tetap keras' (00:00)."
+  },
+  {
+   "addressed": false,
+   "change": "Enhance the 0–2s hook visual: Replace the static 2D fish illustration with a visceral tactile demonstration (e.g. chopsticks failing to snap a raw hard bone vs effortlessly slicing presto bandeng).",
+   "note": "Not addressed. 00:00–00:02 still relies on the clean 2D cutaway graphic with a 'DURI KERAS ->' text callout rather than a visceral tactile demonstration of bone texture or real food interaction."
+  },
+  {
+   "addressed": true,
+   "change": "Clear safe-zone hazards: Pull right-edge annotations like 'PENGUNCI TUTUP' (00:31) inward away from TikTok/Reels action buttons, and increase the size/weight of the pressure gauge readings.",
+   "note": "Addressed. 'PENGUNCI TUTUP' at 00:34 is placed centrally near the locking pin well clear of the right UI interaction column, and the temperature/pressure gauge figures at the top are bold, high-contrast, and easily legible."
+  },
+  {
+   "addressed": true,
+   "change": "Give the 'MAMPET!' emergency valve beat breathing room (00:27–00:29): Add a distinct audio alert or visual pulse to let the danger of pressure buildup land before showing the valve release.",
+   "note": "Addressed. 00:30–00:31 introduces flashing red hazard shockwaves and an explicit 'MAMPET! 1,5 kg/cm²' warning badge, giving the pressure buildup proper dramatic weight before cutting to the relief valve."
+  },
+  {
+   "addressed": true,
+   "change": "Smooth the affiliate transition: Bridge the educational safety breakdown into the buying recommendation (00:33–00:36) more naturally so it doesn't feel like an abrupt ad drop.",
+   "note": "Addressed. The recommendation at 00:35–00:37 is integrated organically as a smart buyer's safety checklist ('Sebelum beli presto, cek 3 pengaman ini') directly referencing the three components just explained."
+  }
+ ],
+ "flow_notes": "The narrative arc is logical, engaging, and easy to follow: relatable culinary frustration -> physical constraint of normal boiling (100 °C) -> pressure physics & collagen dissolution (120 °C) -> three-tier safety engineering -> practical buyer advice -> seamless infinite loop.",
+ "hook_notes": "The opening line ('Bandeng dikukus biasa, durinya tetap keras. Masuk presto... durinya lunak') taps into an immediate, universal cultural touchpoint in Indonesia. However, the visual delivery remains a sterile 2D cross-section schematic rather than visceral food content, dampening stop-scroll power.",
+ "hook_score": 6,
+ "legibility": "Excellent. Typography is crisp, subtitle pills are centered with high contrast and positioned above TikTok's bottom caption zone, and all technical badges (temperature, pressure, safety features) remain well inside vertical 9:16 safe margins.",
+ "narrator_notes": "The voiceover is delivered by a single consistent male speaker with uniform vocal timbre, energy level, microphone placement, and conversational Indonesian pacing throughout.",
+ "narrator_uniform": true,
+ "overall_score": 8,
+ "pace": "just right",
+ "top_changes": [
+  "Replace the 0–2s hook visual with a tactile demo or macro food footage showing chopsticks effortlessly cutting through tender bandeng presto bone versus bouncing off hard steamed bone.",
+  "Clarify the collagen mechanism at 00:18–00:20 by explaining that collagen acts as the bone's structural 'glue' that liquefies into gelatin at 120 °C.",
+  "Trim 1 second off the 00:19–00:22 simmer phase to eliminate the brief visual plateau while waiting for the collagen timer.",
+  "Add a low-frequency alert tone or subtle alarm SFX at 00:30 when 'MAMPET!' flashes to elevate the hazard tension right before the safety valve releases.",
+  "Make the lid safety tip at 00:38 actionable by explicitly stating 'Tunggu pin merah turun sendiri' rather than just a general 'Jangan pernah paksa buka'."
+ ],
+ "virality_estimate": "150,000 – 450,000 views on TikTok & Instagram Reels. Solid mid-tier performer with strong completion and rewatch rates driven by the seamless loop and safety angle, but capped from breakout viral scale due to the lack of an irresistible tactile food hook."
+}

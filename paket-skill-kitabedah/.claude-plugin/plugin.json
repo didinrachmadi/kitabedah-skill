@@ -1,0 +1,8 @@
+{
+  "name": "anatomy-studio",
+  "version": "1.1.0",
+  "description": "Make cut-open short videos with Claude Code: formula-film (rip the label off real products and stack their ingredients by estimated amount), anatomy-film (real machines cut open, narrated) and anatomy (the isometric drawing engine).",
+  "author": { "name": "kitabedah" },
+  "license": "MIT",
+  "keywords": ["video", "tiktok", "reels", "shorts", "explainer", "skincare", "ingredients", "isometric", "svg", "tts"]
+}

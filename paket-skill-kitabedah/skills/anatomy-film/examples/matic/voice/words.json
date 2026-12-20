@@ -1,0 +1,706 @@
+{
+ "b0": {
+  "file": "vo-b0.wav",
+  "offset": 0.0,
+  "duration": 3.18,
+  "words": [
+   {
+    "word": "Motor",
+    "start": 0.3,
+    "end": 0.6
+   },
+   {
+    "word": "bebek",
+    "start": 0.6,
+    "end": 0.9
+   },
+   {
+    "word": "oper",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "word": "gigi",
+    "start": 1.2,
+    "end": 1.6
+   },
+   {
+    "word": "pakai",
+    "start": 1.6,
+    "end": 1.8
+   },
+   {
+    "word": "kaki,",
+    "start": 1.8,
+    "end": 2.2
+   },
+   {
+    "word": "cetek",
+    "start": 2.3,
+    "end": 2.8
+   },
+   {
+    "word": "cetek.",
+    "start": 2.8,
+    "end": 3.1
+   }
+  ],
+  "heard": "Motor bebek oper gigi pakai kaki, cetek cetek.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b1": {
+  "file": "vo-b1.wav",
+  "offset": 3.18,
+  "duration": 5.07,
+  "words": [
+   {
+    "word": "Motor",
+    "start": 0.02,
+    "end": 0.22
+   },
+   {
+    "word": "matik",
+    "start": 0.22,
+    "end": 0.62
+   },
+   {
+    "word": "enggak",
+    "start": 0.72,
+    "end": 0.92
+   },
+   {
+    "word": "ada",
+    "start": 0.92,
+    "end": 1.12
+   },
+   {
+    "word": "pedal",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "word": "giginya,",
+    "start": 1.32,
+    "end": 1.72
+   },
+   {
+    "word": "tinggal",
+    "start": 1.82,
+    "end": 2.12
+   },
+   {
+    "word": "gas,",
+    "start": 2.12,
+    "end": 2.42
+   },
+   {
+    "word": "ngeeeng.",
+    "start": 2.62,
+    "end": 3.52
+   },
+   {
+    "word": "Kok",
+    "start": 3.82,
+    "end": 3.92
+   },
+   {
+    "word": "bisa?",
+    "start": 3.92,
+    "end": 4.32
+   },
+   {
+    "word": "Kita",
+    "start": 4.42,
+    "end": 4.52
+   },
+   {
+    "word": "bedah.",
+    "start": 4.52,
+    "end": 4.92
+   }
+  ],
+  "heard": "Motor matik enggak ada pedal giginya, tinggal gas, ngeeeng. Kok bisa? Kita bedah.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b2": {
+  "file": "vo-b2.wav",
+  "offset": 8.25,
+  "duration": 5.53,
+  "words": [
+   {
+    "word": "Di",
+    "start": 0.05,
+    "end": 0.15
+   },
+   {
+    "word": "dalamnya",
+    "start": 0.15,
+    "end": 0.65
+   },
+   {
+    "word": "ada",
+    "start": 0.65,
+    "end": 0.75
+   },
+   {
+    "word": "dua",
+    "start": 0.75,
+    "end": 0.95
+   },
+   {
+    "word": "puli,",
+    "start": 0.95,
+    "end": 1.35
+   },
+   {
+    "word": "disambung",
+    "start": 1.35,
+    "end": 2.05
+   },
+   {
+    "word": "belt.",
+    "start": 2.05,
+    "end": 2.55
+   },
+   {
+    "word": "Puli",
+    "start": 2.55,
+    "end": 2.75
+   },
+   {
+    "word": "depan",
+    "start": 2.75,
+    "end": 3.15
+   },
+   {
+    "word": "diputar",
+    "start": 3.15,
+    "end": 3.45
+   },
+   {
+    "word": "mesin,",
+    "start": 3.45,
+    "end": 3.95
+   },
+   {
+    "word": "puli",
+    "start": 4.05,
+    "end": 4.25
+   },
+   {
+    "word": "belakang",
+    "start": 4.25,
+    "end": 4.75
+   },
+   {
+    "word": "muterin",
+    "start": 4.75,
+    "end": 5.05
+   },
+   {
+    "word": "roda.",
+    "start": 5.05,
+    "end": 5.45
+   }
+  ],
+  "heard": "Di dalamnya ada dua puli, disambung belt. Puli depan diputar mesin, puli belakang muterin roda.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b3": {
+  "file": "vo-b3.wav",
+  "offset": 13.78,
+  "duration": 4.36,
+  "words": [
+   {
+    "word": "Pas",
+    "start": 0.02,
+    "end": 0.22
+   },
+   {
+    "word": "mulai",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "word": "jalan,",
+    "start": 0.42,
+    "end": 0.92
+   },
+   {
+    "word": "depan",
+    "start": 1.02,
+    "end": 1.32
+   },
+   {
+    "word": "kecil,",
+    "start": 1.32,
+    "end": 1.82
+   },
+   {
+    "word": "belakang",
+    "start": 1.82,
+    "end": 2.12
+   },
+   {
+    "word": "besar",
+    "start": 2.12,
+    "end": 2.52
+   },
+   {
+    "word": "kayak",
+    "start": 2.52,
+    "end": 2.72
+   },
+   {
+    "word": "gigi",
+    "start": 2.72,
+    "end": 3.02
+   },
+   {
+    "word": "satu,",
+    "start": 3.02,
+    "end": 3.42
+   },
+   {
+    "word": "tarikannya",
+    "start": 3.42,
+    "end": 3.92
+   },
+   {
+    "word": "kuat.",
+    "start": 3.92,
+    "end": 4.32
+   }
+  ],
+  "heard": "Pas mulai jalan, depan kecil, belakang besar kayak gigi satu, tarikannya kuat.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b4": {
+  "file": "vo-b4.wav",
+  "offset": 18.14,
+  "duration": 6.77,
+  "words": [
+   {
+    "word": "Makin",
+    "start": 0.06,
+    "end": 0.26
+   },
+   {
+    "word": "kencang",
+    "start": 0.26,
+    "end": 0.56
+   },
+   {
+    "word": "mesin",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "word": "mutar,",
+    "start": 0.76,
+    "end": 1.26
+   },
+   {
+    "word": "enam",
+    "start": 1.36,
+    "end": 1.66
+   },
+   {
+    "word": "roller",
+    "start": 1.66,
+    "end": 2.06
+   },
+   {
+    "word": "di",
+    "start": 2.06,
+    "end": 2.16
+   },
+   {
+    "word": "puli",
+    "start": 2.16,
+    "end": 2.36
+   },
+   {
+    "word": "depan",
+    "start": 2.36,
+    "end": 2.76
+   },
+   {
+    "word": "makin",
+    "start": 2.76,
+    "end": 3.06
+   },
+   {
+    "word": "kelempar",
+    "start": 3.06,
+    "end": 3.46
+   },
+   {
+    "word": "keluar",
+    "start": 3.46,
+    "end": 3.86
+   },
+   {
+    "word": "kayak",
+    "start": 3.86,
+    "end": 3.96
+   },
+   {
+    "word": "kita",
+    "start": 3.96,
+    "end": 4.16
+   },
+   {
+    "word": "di",
+    "start": 4.16,
+    "end": 4.26
+   },
+   {
+    "word": "komidi",
+    "start": 4.26,
+    "end": 4.56
+   },
+   {
+    "word": "putar.",
+    "start": 4.56,
+    "end": 4.96
+   },
+   {
+    "word": "Roller",
+    "start": 5.06,
+    "end": 5.46
+   },
+   {
+    "word": "ini",
+    "start": 5.46,
+    "end": 5.66
+   },
+   {
+    "word": "ngerapatin",
+    "start": 5.66,
+    "end": 6.26
+   },
+   {
+    "word": "pulinya.",
+    "start": 6.26,
+    "end": 6.66
+   }
+  ],
+  "heard": "Makin kencang mesin mutar, enam roller di puli depan makin kelempar keluar kayak kita di komidi putar. Roller ini ngerapatin pulinya.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b5": {
+  "file": "vo-b5.wav",
+  "offset": 24.91,
+  "duration": 7.01,
+  "words": [
+   {
+    "word": "Pulinya",
+    "start": 0.09,
+    "end": 0.39
+   },
+   {
+    "word": "kan",
+    "start": 0.39,
+    "end": 0.49
+   },
+   {
+    "word": "miring,",
+    "start": 0.49,
+    "end": 0.99
+   },
+   {
+    "word": "jadi",
+    "start": 0.99,
+    "end": 1.29
+   },
+   {
+    "word": "belt",
+    "start": 1.29,
+    "end": 1.59
+   },
+   {
+    "word": "ke",
+    "start": 1.59,
+    "end": 1.69
+   },
+   {
+    "word": "dorong",
+    "start": 1.69,
+    "end": 1.99
+   },
+   {
+    "word": "naik,",
+    "start": 1.99,
+    "end": 2.39
+   },
+   {
+    "word": "lingkarannya",
+    "start": 2.39,
+    "end": 2.89
+   },
+   {
+    "word": "membesar.",
+    "start": 2.89,
+    "end": 3.39
+   },
+   {
+    "word": "Belt",
+    "start": 3.59,
+    "end": 3.79
+   },
+   {
+    "word": "enggak",
+    "start": 3.79,
+    "end": 3.89
+   },
+   {
+    "word": "bisa",
+    "start": 3.89,
+    "end": 4.09
+   },
+   {
+    "word": "molor,",
+    "start": 4.09,
+    "end": 4.59
+   },
+   {
+    "word": "jadi",
+    "start": 4.59,
+    "end": 4.79
+   },
+   {
+    "word": "di",
+    "start": 4.79,
+    "end": 4.89
+   },
+   {
+    "word": "belakang",
+    "start": 4.89,
+    "end": 5.39
+   },
+   {
+    "word": "belt-nya",
+    "start": 5.39,
+    "end": 5.69
+   },
+   {
+    "word": "turun,",
+    "start": 5.69,
+    "end": 6.19
+   },
+   {
+    "word": "pernya",
+    "start": 6.29,
+    "end": 6.59
+   },
+   {
+    "word": "ngalah,",
+    "start": 6.59,
+    "end": 6.99
+   }
+  ],
+  "heard": "Pulinya kan miring, jadi belt ke dorong naik, lingkarannya membesar. Belt enggak bisa molor, jadi di belakang belt-nya turun, pernya ngalah,",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b6": {
+  "file": "vo-b6.wav",
+  "offset": 31.92,
+  "duration": 5.12,
+  "words": [
+   {
+    "word": "depan",
+    "start": 0.08,
+    "end": 0.28
+   },
+   {
+    "word": "besar,",
+    "start": 0.28,
+    "end": 0.88
+   },
+   {
+    "word": "belakang",
+    "start": 0.88,
+    "end": 1.18
+   },
+   {
+    "word": "kecil",
+    "start": 1.18,
+    "end": 1.58
+   },
+   {
+    "word": "kayak",
+    "start": 1.58,
+    "end": 1.78
+   },
+   {
+    "word": "gigi",
+    "start": 1.78,
+    "end": 1.98
+   },
+   {
+    "word": "empat",
+    "start": 1.98,
+    "end": 2.38
+   },
+   {
+    "word": "buat",
+    "start": 2.38,
+    "end": 2.48
+   },
+   {
+    "word": "ngebut",
+    "start": 2.48,
+    "end": 2.88
+   },
+   {
+    "word": "dan",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "word": "pindahnya",
+    "start": 3.08,
+    "end": 3.58
+   },
+   {
+    "word": "mulus",
+    "start": 3.58,
+    "end": 4.18
+   },
+   {
+    "word": "tanpa",
+    "start": 4.28,
+    "end": 4.68
+   },
+   {
+    "word": "cetek.",
+    "start": 4.68,
+    "end": 5.08
+   }
+  ],
+  "heard": "depan besar, belakang kecil kayak gigi empat buat ngebut dan pindahnya mulus tanpa cetek.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b7": {
+  "file": "vo-b7.wav",
+  "offset": 37.04,
+  "duration": 4.0,
+  "words": [
+   {
+    "word": "Makanya",
+    "start": 0.06,
+    "end": 0.36
+   },
+   {
+    "word": "pas",
+    "start": 0.36,
+    "end": 0.46
+   },
+   {
+    "word": "di",
+    "start": 0.46,
+    "end": 0.56
+   },
+   {
+    "word": "gas,",
+    "start": 0.56,
+    "end": 1.06
+   },
+   {
+    "word": "suara",
+    "start": 1.06,
+    "end": 1.36
+   },
+   {
+    "word": "mesinnya",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "word": "nahan",
+    "start": 1.56,
+    "end": 2.16
+   },
+   {
+    "word": "tapi",
+    "start": 2.26,
+    "end": 2.46
+   },
+   {
+    "word": "motornya",
+    "start": 2.46,
+    "end": 2.96
+   },
+   {
+    "word": "terus",
+    "start": 2.96,
+    "end": 3.36
+   },
+   {
+    "word": "nambah",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "word": "kencang.",
+    "start": 3.56,
+    "end": 3.96
+   }
+  ],
+  "heard": "Makanya pas di gas, suara mesinnya nahan tapi motornya terus nambah kencang.",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ },
+ "b8": {
+  "file": "vo-b8.wav",
+  "offset": 41.04,
+  "duration": 2.14,
+  "words": [
+   {
+    "word": "Giginya",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "word": "pindah",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "word": "sendiri,",
+    "start": 0.76,
+    "end": 1.16
+   },
+   {
+    "word": "beda",
+    "start": 1.26,
+    "end": 1.56
+   },
+   {
+    "word": "sama",
+    "start": 1.56,
+    "end": 1.96
+   }
+  ],
+  "heard": "Giginya pindah sendiri, beda sama",
+  "contiguous": true,
+  "take": "single/fast-0.wav",
+  "tempo": 1.0
+ }
+}
