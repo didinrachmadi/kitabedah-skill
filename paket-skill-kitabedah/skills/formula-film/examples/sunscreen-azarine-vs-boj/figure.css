@@ -1,0 +1,28 @@
+/* Formula Rahasia: a bathroom counter, two real tubes, clear plastic under the printed labels. */
+.fr-svg{overflow:hidden}
+.fr-wall{fill:#f3f0ec}
+.fr-grout{fill:none;stroke:#e2dcd5;stroke-width:1.2}
+.fr-counter-top{fill:#ece7e1}
+.fr-counter-face{fill:#ddd5cd}
+.fr-edge{fill:none;stroke:#2b2826;stroke-width:1.1;stroke-linecap:round}
+.fr-outline{stroke:#2b2b2e;stroke-width:1.1;stroke-linejoin:round}
+.fr-lid{fill:none;stroke:#b8bfc0;stroke-width:1}
+.fr-notch{fill:#e4e8e8;stroke:#b8bfc0;stroke-width:.9}
+.fr-contact{fill:#4f4038;opacity:.3;filter:url(#fr-blur)}
+.fr-wallshadow{fill:#7c6b60;opacity:.09;filter:url(#fr-blur)}
+.fr-inner{fill:#f4f6f7}
+.fr-interface{fill:none;stroke:#ffffff;stroke-opacity:.85;stroke-width:1.1px;vector-effect:non-scaling-stroke}
+.fr-onepct{fill:none;stroke:#d6336c;stroke-width:2.6px;stroke-dasharray:.1 4.4;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.fr-meniscus{fill:none;stroke:#ffffff;stroke-width:1.6px;vector-effect:non-scaling-stroke}
+.fr-skin{fill:#ffffff;opacity:.08}
+.fr-frost{fill:none;stroke:#ffffff;stroke-width:6px;opacity:.5;filter:url(#fr-blur3)}
+.fr-glint{fill:none;stroke:#ffffff;stroke-linecap:round;filter:url(#fr-blur3)}
+.fr-crimp{fill:#eef2f3;stroke:#2b2b2e;stroke-width:1}
+.fr-ridge{fill:none;stroke:#d3dadb;stroke-width:.8}
+.fr-scrap-edge{fill:none;stroke:#3a3530;stroke-opacity:.35;stroke-width:.8}
+.fr-cabinet{fill:#e3ddd6}
+.fr-under{fill:#5e5048;opacity:.16}
+.fr-seam{fill:none;stroke:#cfc7be;stroke-width:1}
+.fr-handle{fill:none;stroke:#a89c90;stroke-width:3;stroke-linecap:round}
+.fr-rib path{fill:none;stroke:#c9cfd0;stroke-width:.9}
+.fr-rays path{fill:none;stroke:#7b5cf0;stroke-width:3.6px;stroke-linecap:round;stroke-dasharray:11 7;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 3px #a48bff)}

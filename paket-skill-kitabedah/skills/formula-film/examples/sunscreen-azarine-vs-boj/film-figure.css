@@ -1,0 +1,28 @@
+/* Formula Rahasia film: an editorial look for the new persona. A serif title, raspberry as the one accent
+   (the spoken word, the 1 % line, the accent word in titles), violet only for UV filters. */
+html.filming .film.iso-plate{--anatomy-card:#f7f3ef;--fr-accent:#c92a5d;--fr-uv:#6a4fd1;background:#f7f3ef}
+html.filming .film .film-title{font-family:ui-serif,"New York",Georgia,serif;font-weight:700;font-size:33px;line-height:1.1;letter-spacing:-.01em;color:#231d1a}
+html.filming .film .film-title em{font-style:italic;color:var(--fr-accent)}
+html.filming .film .film-readout{top:178px}
+html.filming .film .film-value{font-family:ui-serif,"New York",Georgia,serif;font-weight:700;font-size:40px;color:#231d1a;min-width:0}
+html.filming .film .film-value small{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7b6f68;margin-left:8px}
+html.filming .film .film-meta{color:#5d524c}
+html.filming .film .film-mode{background:#231d1a;letter-spacing:.08em}
+html.filming .film .film-mode[data-mode="uv"]{background:var(--fr-uv)}
+html.filming .film .film-mode[data-mode="accent"]{background:var(--fr-accent)}
+html.filming .film .film-word.on{color:#ffffff;background:var(--fr-accent);box-shadow:0 0 0 2px var(--fr-accent)}
+html.filming .film .film-tag{font-size:16px;letter-spacing:.03em;background:#231d1aee;padding:7px 11px 6px}
+html.filming .film .film-tag[data-uv]{background:var(--fr-uv)}
+html.filming .film .film-tag[data-line]{background:var(--fr-accent)}
+html.filming .film .film-tag small{font-weight:600;opacity:.8;margin-left:6px;letter-spacing:.02em}
+/* stamps in the title's serif, italic and lower case: a sound word, not a comic burst */
+html.filming .film .film-stamp{font-family:ui-serif,"New York",Georgia,serif;font-style:italic;font-weight:800;font-size:62px;letter-spacing:-.01em;color:#ffffff;-webkit-text-stroke:6px #231d1a;text-shadow:0 4px 0 #231d1a}
+html.filming .film .film-stamp[data-kind="accent"]{color:#ffffff;-webkit-text-stroke:7px var(--fr-accent);text-shadow:0 5px 0 var(--fr-accent)}
+html.filming .film .film-stamp[data-kind="uv"]{color:#ffffff;-webkit-text-stroke:7px var(--fr-uv);text-shadow:0 5px 0 var(--fr-uv)}
+/* "perkiraan": a small note under the readout while the layers are on screen */
+.fr-note{position:absolute;left:30px;top:236px;z-index:3;font:600 13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;letter-spacing:.02em;color:#5d524c;background:#ffffffd9;border-radius:999px;padding:6px 10px 5px;opacity:0;pointer-events:none;box-shadow:0 2px 8px #0000000f}
+/* the verdict card: two rows, one per tube */
+.film-check{left:24px;top:252px}
+/* captions a little lower than the kit's, so close-ups keep more room above them (two lines still end by ~710) */
+html.filming .film .film-caption{top:606px}
+html.filming .film .film-stamp[data-kind="spoil"]{color:#ffffff;-webkit-text-stroke:7px #7a5a3e;text-shadow:0 5px 0 #7a5a3e}

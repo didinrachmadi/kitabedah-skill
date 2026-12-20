@@ -1,0 +1,597 @@
+{
+ "b0": {
+  "file": "vo-b0.wav",
+  "offset": 0.0,
+  "duration": 5.0094,
+  "words": [
+   {
+    "word": "Sunscreen",
+    "start": 0.189,
+    "end": 0.755
+   },
+   {
+    "word": "Rp70.000",
+    "start": 0.755,
+    "end": 1.792
+   },
+   {
+    "word": "sama",
+    "start": 1.887,
+    "end": 1.981
+   },
+   {
+    "word": "yang",
+    "start": 1.981,
+    "end": 2.075
+   },
+   {
+    "word": "hampir",
+    "start": 2.075,
+    "end": 2.358
+   },
+   {
+    "word": "Rp200.000.",
+    "start": 2.358,
+    "end": 3.113
+   },
+   {
+    "word": "Isinya",
+    "start": 3.208,
+    "end": 3.396
+   },
+   {
+    "word": "beda",
+    "start": 3.396,
+    "end": 3.585
+   },
+   {
+    "word": "apa?",
+    "start": 3.585,
+    "end": 3.962
+   },
+   {
+    "word": "Kita",
+    "start": 4.151,
+    "end": 4.34
+   },
+   {
+    "word": "kupas.",
+    "start": 4.34,
+    "end": 4.717
+   }
+  ],
+  "heard": "Sunscreen Rp70.000 sama yang hampir Rp200.000. Isinya beda apa? Kita kupas.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b1": {
+  "file": "vo-b1.wav",
+  "offset": 5.0094,
+  "duration": 6.217,
+  "words": [
+   {
+    "word": "Yang",
+    "start": 0.557,
+    "end": 0.745
+   },
+   {
+    "word": "Rp70.000.",
+    "start": 0.745,
+    "end": 1.594
+   },
+   {
+    "word": "Paling",
+    "start": 1.783,
+    "end": 1.972
+   },
+   {
+    "word": "banyak",
+    "start": 1.972,
+    "end": 2.349
+   },
+   {
+    "word": "air,",
+    "start": 2.349,
+    "end": 3.104
+   },
+   {
+    "word": "terus",
+    "start": 3.198,
+    "end": 3.481
+   },
+   {
+    "word": "gliserin",
+    "start": 3.481,
+    "end": 4.236
+   },
+   {
+    "word": "sama",
+    "start": 4.236,
+    "end": 4.613
+   },
+   {
+    "word": "propanediol.",
+    "start": 4.613,
+    "end": 5.462
+   },
+   {
+    "word": "Makanya",
+    "start": 5.557,
+    "end": 5.84
+   },
+   {
+    "word": "gel.",
+    "start": 5.84,
+    "end": 6.217
+   }
+  ],
+  "heard": "Yang Rp70.000. Paling banyak air, terus gliserin sama propanediol. Makanya gel.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b2": {
+  "file": "vo-b2.wav",
+  "offset": 11.2264,
+  "duration": 5.4151,
+  "words": [
+   {
+    "word": "Filternya",
+    "start": 0.189,
+    "end": 0.66
+   },
+   {
+    "word": "tiga,",
+    "start": 0.66,
+    "end": 0.943
+   },
+   {
+    "word": "EHMC",
+    "start": 0.943,
+    "end": 1.698
+   },
+   {
+    "word": "buat",
+    "start": 1.792,
+    "end": 1.981
+   },
+   {
+    "word": "UVB",
+    "start": 1.981,
+    "end": 2.358
+   },
+   {
+    "word": "yang",
+    "start": 2.358,
+    "end": 2.453
+   },
+   {
+    "word": "bikin",
+    "start": 2.453,
+    "end": 2.642
+   },
+   {
+    "word": "gosong,",
+    "start": 2.642,
+    "end": 3.302
+   },
+   {
+    "word": "avobenzone",
+    "start": 3.396,
+    "end": 4.057
+   },
+   {
+    "word": "buat",
+    "start": 4.057,
+    "end": 4.34
+   },
+   {
+    "word": "UVA",
+    "start": 4.34,
+    "end": 4.623
+   },
+   {
+    "word": "yang",
+    "start": 4.623,
+    "end": 4.811
+   },
+   {
+    "word": "bikin",
+    "start": 4.811,
+    "end": 5.0
+   },
+   {
+    "word": "flek.",
+    "start": 5.0,
+    "end": 5.377
+   }
+  ],
+  "heard": "Filternya tiga, EHMC buat UVB yang bikin gosong, avobenzone buat UVA yang bikin flek.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b3": {
+  "file": "vo-b3.wav",
+  "offset": 16.6415,
+  "duration": 3.6132,
+  "words": [
+   {
+    "word": "Avobenzone",
+    "start": 0.057,
+    "end": 0.528
+   },
+   {
+    "word": "gampang",
+    "start": 0.528,
+    "end": 0.717
+   },
+   {
+    "word": "rusak",
+    "start": 0.717,
+    "end": 1.0
+   },
+   {
+    "word": "karena",
+    "start": 1.0,
+    "end": 1.189
+   },
+   {
+    "word": "matahari",
+    "start": 1.189,
+    "end": 1.66
+   },
+   {
+    "word": "dan",
+    "start": 1.755,
+    "end": 2.038
+   },
+   {
+    "word": "octocrylene",
+    "start": 2.038,
+    "end": 2.604
+   },
+   {
+    "word": "ini",
+    "start": 2.604,
+    "end": 2.792
+   },
+   {
+    "word": "penjaganya.",
+    "start": 2.792,
+    "end": 3.453
+   }
+  ],
+  "heard": "Avobenzone gampang rusak karena matahari dan octocrylene ini penjaganya.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b4": {
+  "file": "vo-b4.wav",
+  "offset": 20.2547,
+  "duration": 4.1415,
+  "words": [
+   {
+    "word": "Tips,",
+    "start": 0.028,
+    "end": 0.406
+   },
+   {
+    "word": "semua",
+    "start": 0.594,
+    "end": 0.877
+   },
+   {
+    "word": "yang",
+    "start": 0.877,
+    "end": 0.972
+   },
+   {
+    "word": "ditulis",
+    "start": 0.972,
+    "end": 1.349
+   },
+   {
+    "word": "setelah",
+    "start": 1.349,
+    "end": 1.632
+   },
+   {
+    "word": "phenoxyethanol",
+    "start": 1.632,
+    "end": 2.575
+   },
+   {
+    "word": "kadarnya",
+    "start": 2.575,
+    "end": 3.047
+   },
+   {
+    "word": "maksimal",
+    "start": 3.047,
+    "end": 3.425
+   },
+   {
+    "word": "1%.",
+    "start": 3.425,
+    "end": 4.085
+   }
+  ],
+  "heard": "Tips, semua yang ditulis setelah phenoxyethanol kadarnya maksimal 1%.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b5": {
+  "file": "vo-b5.wav",
+  "offset": 24.3962,
+  "duration": 2.7264,
+  "words": [
+   {
+    "word": "Sekarang",
+    "start": 0.132,
+    "end": 0.698
+   },
+   {
+    "word": "yang",
+    "start": 0.698,
+    "end": 0.887
+   },
+   {
+    "word": "hampir",
+    "start": 0.887,
+    "end": 1.264
+   },
+   {
+    "word": "Rp200.000.",
+    "start": 1.264,
+    "end": 2.019
+   },
+   {
+    "word": "Kupas.",
+    "start": 2.113,
+    "end": 2.491
+   }
+  ],
+  "heard": "Sekarang yang hampir Rp200.000. Kupas.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b6": {
+  "file": "vo-b6.wav",
+  "offset": 27.1226,
+  "duration": 3.1321,
+  "words": [
+   {
+    "word": "Filternya",
+    "start": 0.613,
+    "end": 0.991
+   },
+   {
+    "word": "empat",
+    "start": 0.991,
+    "end": 1.274
+   },
+   {
+    "word": "dan",
+    "start": 1.274,
+    "end": 1.462
+   },
+   {
+    "word": "enggak",
+    "start": 1.462,
+    "end": 1.651
+   },
+   {
+    "word": "ada",
+    "start": 1.651,
+    "end": 1.934
+   },
+   {
+    "word": "avobenzone",
+    "start": 1.934,
+    "end": 2.406
+   },
+   {
+    "word": "sama",
+    "start": 2.406,
+    "end": 2.594
+   },
+   {
+    "word": "sekali.",
+    "start": 2.594,
+    "end": 3.066
+   }
+  ],
+  "heard": "Filternya empat dan enggak ada avobenzone sama sekali.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b7": {
+  "file": "vo-b7.wav",
+  "offset": 30.2547,
+  "duration": 2.5094,
+  "words": [
+   {
+    "word": "Dia",
+    "start": 0.028,
+    "end": 0.217
+   },
+   {
+    "word": "pakai",
+    "start": 0.217,
+    "end": 0.406
+   },
+   {
+    "word": "minyak",
+    "start": 0.406,
+    "end": 0.594
+   },
+   {
+    "word": "ringan,",
+    "start": 0.594,
+    "end": 1.066
+   },
+   {
+    "word": "makanya",
+    "start": 1.16,
+    "end": 1.443
+   },
+   {
+    "word": "krim",
+    "start": 1.443,
+    "end": 1.726
+   },
+   {
+    "word": "bukan",
+    "start": 1.726,
+    "end": 2.009
+   },
+   {
+    "word": "gel.",
+    "start": 2.009,
+    "end": 2.481
+   }
+  ],
+  "heard": "Dia pakai minyak ringan, makanya krim bukan gel.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b8": {
+  "file": "vo-b8.wav",
+  "offset": 32.7642,
+  "duration": 6.6509,
+  "words": [
+   {
+    "word": "Bedanya",
+    "start": 0.066,
+    "end": 0.726
+   },
+   {
+    "word": "di",
+    "start": 0.726,
+    "end": 0.821
+   },
+   {
+    "word": "filter",
+    "start": 0.821,
+    "end": 1.387
+   },
+   {
+    "word": "sama",
+    "start": 1.387,
+    "end": 1.764
+   },
+   {
+    "word": "tekstur.",
+    "start": 1.764,
+    "end": 2.33
+   },
+   {
+    "word": "Tapi",
+    "start": 2.33,
+    "end": 2.991
+   },
+   {
+    "word": "sunscreen",
+    "start": 3.085,
+    "end": 3.462
+   },
+   {
+    "word": "apapun",
+    "start": 3.462,
+    "end": 4.028
+   },
+   {
+    "word": "luntur",
+    "start": 4.028,
+    "end": 4.406
+   },
+   {
+    "word": "karena",
+    "start": 4.406,
+    "end": 4.594
+   },
+   {
+    "word": "keringat,",
+    "start": 4.594,
+    "end": 4.972
+   },
+   {
+    "word": "pakai",
+    "start": 4.972,
+    "end": 5.16
+   },
+   {
+    "word": "cukup",
+    "start": 5.16,
+    "end": 5.632
+   },
+   {
+    "word": "ulang",
+    "start": 5.632,
+    "end": 5.915
+   },
+   {
+    "word": "tiap",
+    "start": 5.915,
+    "end": 6.104
+   },
+   {
+    "word": "2",
+    "start": 6.104,
+    "end": 6.292
+   },
+   {
+    "word": "jam.",
+    "start": 6.292,
+    "end": 6.575
+   }
+  ],
+  "heard": "Bedanya di filter sama tekstur. Tapi sunscreen apapun luntur karena keringat, pakai cukup ulang tiap 2 jam.",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ },
+ "b9": {
+  "file": "vo-b9.wav",
+  "offset": 39.4151,
+  "duration": 1.5094,
+  "words": [
+   {
+    "word": "Jadi",
+    "start": 0.113,
+    "end": 0.679
+   },
+   {
+    "word": "kamu",
+    "start": 0.679,
+    "end": 0.868
+   },
+   {
+    "word": "pilih",
+    "start": 0.868,
+    "end": 0.962
+   },
+   {
+    "word": "yang",
+    "start": 0.962,
+    "end": 1.151
+   },
+   {
+    "word": "mana?",
+    "start": 1.151,
+    "end": 1.34
+   }
+  ],
+  "heard": "Jadi kamu pilih yang mana?",
+  "contiguous": true,
+  "take": "single/brisk-2.wav",
+  "tempo": 1.06
+ }
+}

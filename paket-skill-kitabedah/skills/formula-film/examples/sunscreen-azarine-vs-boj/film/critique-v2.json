@@ -1,0 +1,61 @@
+{
+ "ai_look_notes": "The video heavily signals an AI/Canva motion graphic template: 100% flat 2D vector illustrations of bottles, synthetic floating liquid gradient layers, a sterile generic kitchen backsplash, perfectly placed motion graphic pop-ups, and a flawless but emotionally detached neural TTS voice. There is zero human touch, no skin swatches, and no authentic product texture.",
+ "audio_notes": "Audio mix is clean and well-balanced (voice is centered and clear, sound effects like 'sreek' and pops are crisp). However, the lack of an engaging background music track makes the audio bed feel sterile, clinical, and dry.",
+ "brand_safety_notes": "Brand safety is very high in this version. Removing the contentious #20 rice extract claim completely eliminated the risk of BOJ chemist call-outs or brand disputes. The explanation of Azarine's filters (EHMC, avobenzone + octocrylene stabilizer) and water-gel base is chemically sound and legally accurate. The PerBPOM 1% phenoxyethanol tip and the on-screen disclaimer ('Proporsi = perkiraan dari urutan label') provide solid regulatory and ethical protection.",
+ "clarity_issues": [
+  "00:12-00:16 & 00:28-00:30: Dropping raw chemical acronyms (EHMC, DHHB, EHT, MBBT, DBT) without translating them into tangible consumer benefits (e.g. 'filter modern yang nggak bikin mata perih' vs 'filter klasik') creates cognitive overload for everyday viewers.",
+  "00:21-00:24: The phenoxyethanol 1% rule is thrown in abruptly without connecting it back to why viewers should care when scanning an ingredient list.",
+  "00:31-00:33: Explaining that Dibutyl Adipate is a 'minyak ringan' explains why it's a cream, but misses explaining how it actually feels on tropical Indonesian oily/acne-prone skin."
+ ],
+ "climax_notes": "The climax is essentially missing. In an attempt to avoid the rice claim controversy, the #20 extract reveal was completely stripped out. At 00:25, the video only offers a routine 'Kupas!' paper-tear transition. There is no 'aha!' revelation, contrast spike, or dramatic hook to reward the viewer for watching past the halfway mark.",
+ "dead_moments": [
+  "00:21-00:24 (approx. 3-4s): The phenoxyethanol tip screen is visually static; the Azarine bottle stands idle with tiny text while the voiceover lectures.",
+  "00:34-00:36 (approx. 2s): The comparison slide ('Bedanya di filter sama tekstur') freezes on two idle illustrated bottles with very little visual movement."
+ ],
+ "ending_loop_notes": "The loop is well executed. The concluding question at 00:40 ('Jadi, kamu pilih yang mana?') flows seamlessly right back into the opening hook at 00:00 ('Sunscreen 70 ribu sama yang hampir 200 ribu. Isinya beda apa?'). Grammatically and audibly, it forms a natural circular sentence.",
+ "female_appeal": 5,
+ "fixed_from_last_time": [
+  {
+   "addressed": false,
+   "change": "Correct the Beauty of Joseon rice claim: clarify that Rice Bran Water is formulated at 30% (#2 on the Korean INCI list) while Rice Bran Extract sits at #20, avoiding a factually misleading claim that could spark brand backlash or chemist call-outs.",
+   "note": "Not clarified—evaded. Rather than nuancing the 30% Rice Bran Water vs #20 Rice Bran Extract distinction to educate viewers, the entire rice discussion was completely deleted from the video."
+  },
+  {
+   "addressed": true,
+   "change": "Fix UI safe zones: move all right-side ingredient tags on the BOJ bottle (Uvinul, Tinosorb, Iscotrizinol) inward away from the right edge to prevent TikTok/Reels engagement buttons from obstructing the text.",
+   "note": "Fully addressed. The BOJ filter tags (DHHB, EHT, MBBT, DBT) have been moved over to the left side of the bottle, well out of reach of TikTok/Reels right-side action buttons."
+  },
+  {
+   "addressed": false,
+   "change": "Add real-life b-roll or tactile product footage: cut in real bottle textures, hand swatches, or skin application alongside the 2D liquid layer animation to break the generic 'AI/Canva template' aesthetic.",
+   "note": "Not addressed. The video remains 100% 2D digital vector animation with zero real product footage, hand swatches, or skin application."
+  },
+  {
+   "addressed": true,
+   "change": "Resolve the reapplication paradox: briefly explain why even a 'filter lebih awet' still needs reapplication every 2 hours (sweat, sebum breakdown, physical friction) to eliminate viewer confusion.",
+   "note": "Addressed. The script introduces 'luntur kena keringat' at 00:36 as the physical reason all sunscreens must be reapplied every 2 hours, though it bypassed the photostability contrast earlier."
+  },
+  {
+   "addressed": false,
+   "change": "Amplify the climax at 00:25: give the '#20' reveal a punchier audio-visual sting (dramatic zoom, record scratch or alert SFX, and a callout of the front bottle claim) to maximize retention and shares.",
+   "note": "Not addressed. Since the #20 rice extract reveal was deleted, the climax was eliminated entirely rather than amplified. At 00:25 there is only a mild paper-tear transition ('Kupas!')."
+  }
+ ],
+ "flow_notes": "Flow is clean and logically ordered, but feels somewhat stiff and mechanical due to deliberate, evenly spaced pauses between sentences characteristic of AI voice generation.",
+ "hook_notes": "00:00-00:02: The price comparison angle ('Sunscreen 70 ribu sama yang hampir 200 ribu. Isinya beda apa?') is strong and inherently interesting to Indonesian skincare consumers. However, starting with a flat cartoon graphic and paper-peel SFX without a human face, tactile bottle squeeze, or high-energy visual hook dampens scroll-stopping power.",
+ "hook_score": 6,
+ "legibility": "Primary headlines and callouts are bold and legible. Safe zones on the right side are fixed. However, small secondary text annotations ('PROPORSI = PERKIRAAN DARI URUTAN LABEL' and ingredient subtitles like 'pelembap') are too small, thin, and low contrast for viewing on mobile devices with platform UI overlays.",
+ "looks_ai_generated": true,
+ "narrator_notes": "Yes, the narration is 100% one uniform voice from start to finish. Timbre, acoustic environment, vocal pitch, and mic presence remain completely consistent throughout all 41 seconds.",
+ "narrator_uniform": true,
+ "overall_score": 6,
+ "pace": "slightly slow",
+ "top_changes": [
+  "Incorporate real tactile B-roll / texture swatches: Cut in real bottle close-ups and hand/face swatches (Azarine watery gel vs BOJ lotion cream) to break the 2D infographic look and build skincare trust.",
+  "Rebuild a high-value climax at 00:25: Instead of deleting the highlight, explain WHY the 200k sunscreen is worth the money (expensive next-gen photostable European filters that don't sting eyes vs classic filters needing stabilizers).",
+  "Inject vocal warmth and speed up pacing by 10-15%: Either record an authentic human voiceover or tune the TTS cadence to sound like a lively, savvy beauty bestie rather than an educational documentary.",
+  "Translate chemical acronyms into real consumer benefits: Replace or supplement raw INCI codes (EHMC, DHHB, EHT, MBBT, DBT) with relatable terms like 'anti-flek', 'ramah mata sensitif', and 'tanpa whitecast'.",
+  "Boost mobile visual contrast and add warm lo-fi background music: Enlarge sub-text labels and add an upbeat, trendy background track under the voiceover to eliminate the sterile silence."
+ ],
+ "virality_estimate": "3,000 - 8,000 views organically on a new account. While it has good evergreen search potential for 'Azarine vs Beauty of Joseon' comparisons, it lacks the human relatable energy, tactile sensory appeal, and dramatic climax needed to trigger FYP algorithm virality."
+}

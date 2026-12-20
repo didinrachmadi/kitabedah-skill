@@ -1,0 +1,36 @@
+{
+ "ai_look_notes": "100% 2D flat vector illustrations of products and liquid layers instead of physical skincare packaging, texture swatches, or human hands/skin. Paired with clean neural synthetic TTS and motion-graphic graphic styling, it immediately reads as a faceless AI/Canva explainer rather than an authentic beauty creator.",
+ "audio_notes": "Vocal track is studio-clean, crisp, and properly leveled over a subtle, non-intrusive lofi background track. Sound effects (the 'SREEK!' peeling sound at 00:00 and 00:20) are well-timed and punchy. No distortion, clipping, or harsh sibilance.",
+ "brand_safety_notes": "HIGH RISK on Beauty of Joseon: The video states rice extract is at #20 ('Ekstrak berasnya? Di urutan 20'). In the actual Korean formulation/K-beauty labeling, Rice Bran Water is formulated at 30% and sits at #2 right after water, whereas Rice Bran Extract sits lower down (#20). Stating rice is only at #20 without clarifying the 30% Rice Water base is factually misleading and leaves the account vulnerable to brand complaints, debunking by cosmetic chemists, and loss of audience trust. For Azarine, implying classic filters simply break down in sunlight without mentioning photostabilizers and verified BPOM/in-vivo SPF testing could also invite brand scrutiny.",
+ "clarity_issues": [
+  "00:10-00:14: 'EHMC' and 'Avobenzone' are mentioned without briefly explaining what UVB (burning) vs UVA (aging/spots) means in everyday terms for viewers.",
+  "00:16-00:19: The 'Garis 1%' rule is dropped without explaining Indonesian/global cosmetic labeling regulations (why ingredients under 1% can be listed in any order and why Octocrylene under 1% functions as a stabilizer rather than a primary filter).",
+  "00:22-00:24: Four complex modern filter names (Uvinul A+, Uvinul T 150, Tinosorb M, Iscotrizinol) flash simultaneously in 2 seconds without spoken explanation of why they matter, creating cognitive overload.",
+  "00:28-00:32: Logical paradox: the script states the 300k sunscreen pays for 'filter yang lebih awet', but immediately says both must be reapplied every 2 hours, leaving ordinary viewers confused about the actual practical benefit of the expensive filter."
+ ],
+ "climax_notes": "00:25 - 00:28. The reveal that rice extract is listed at #20 ('Ekstrak berasnya? Di urutan 20') is the emotional and intellectual climax/punchline of the video. However, visually it is underwhelming—it only features subtle sparkles and a small text badge, missing the opportunity for a dramatic zoom, punchy sound effect, or side-by-side callout of the brand's 'Rice + Probiotics' packaging claim.",
+ "dead_moments": [
+  "00:03 - 00:05: Slight pause and visual lull after 'Isinya beda apa?' before the peeling animation triggers at 'Kita kupas!'.",
+  "00:18 - 00:20: Visual lingers statically on the peeled Azarine bottle after introducing Octocrylene under 1% before transitioning to BOJ.",
+  "00:33 - 00:35: The closing CTA screen holds statically on the Azarine packshot for nearly 2 seconds with minimal motion before resetting."
+ ],
+ "ending_loop_notes": "The closing line 'Jadi, pilih yang mana?' connects smoothly into the opening hook 'Sunscreen 70 ribu, sama yang 300 ribu. Isinya beda apa?', forming an effective conversational infinite loop. However, the visual cut at 00:35 is a hard jump back to the intact Azarine bottle; an animated whip pan or matching zoom transition would make the visual loop feel truly seamless.",
+ "female_appeal": 7,
+ "flow_notes": "The script follows a tight, logical narrative arc: Price contrast hook -> 70k breakdown (solvents, classic filters, 1% line) -> 300k breakdown (modern stable filters, rice extract reveal) -> Takeaway synthesis (filter longevity vs usage discipline) -> Loop CTA. Transitions feel natural, conversational, and respectful of the audience's intelligence.",
+ "hook_notes": "00:00 - 00:02. The verbal hook ('Sunscreen 70 ribu vs 300 ribu') is a proven, high-converting topic in Indonesian beauty. However, visually only the Azarine bottle is visible for the first 2 seconds; BOJ does not appear until 00:03. The 2D vector graphic peel with a comic-book 'SREEK!' tag feels slightly juvenile and lacks the immediate tactile thumb-stopping power of real sunscreen packaging, skin application, or texture swatches.",
+ "hook_score": 7,
+ "legibility": "Text typography is clean with strong contrast against black rounded subtitle pills. However, there are significant UI safe zone violations: the filter tags on the right side of the BOJ bottle (00:22-00:24) directly collide with TikTok and Instagram Reels engagement icons (avatar, like, comment, bookmark, share buttons). Additionally, bottom subtitles sit dangerously close to the bottom 20% area where username handles, captions, and audio titles overlay.",
+ "looks_ai_generated": true,
+ "narrator_notes": "The narration maintains a single, uniform female voice throughout with identical mic presence, studio acoustics, and energy. While clearly an AI neural TTS model (ElevenLabs style), the intonation is warm, articulate, and fits the 'smart friend' persona well, including a natural conversational chuckle at 00:26.",
+ "narrator_uniform": true,
+ "overall_score": 7,
+ "pace": "just right",
+ "top_changes": [
+  "Correct the Beauty of Joseon rice claim: clarify that Rice Bran Water is formulated at 30% (#2 on the Korean INCI list) while Rice Bran Extract sits at #20, avoiding a factually misleading claim that could spark brand backlash or chemist call-outs.",
+  "Fix UI safe zones: move all right-side ingredient tags on the BOJ bottle (Uvinul, Tinosorb, Iscotrizinol) inward away from the right edge to prevent TikTok/Reels engagement buttons from obstructing the text.",
+  "Add real-life b-roll or tactile product footage: cut in real bottle textures, hand swatches, or skin application alongside the 2D liquid layer animation to break the generic 'AI/Canva template' aesthetic.",
+  "Resolve the reapplication paradox: briefly explain why even a 'filter lebih awet' still needs reapplication every 2 hours (sweat, sebum breakdown, physical friction) to eliminate viewer confusion.",
+  "Amplify the climax at 00:25: give the '#20' reveal a punchier audio-visual sting (dramatic zoom, record scratch or alert SFX, and a callout of the front bottle claim) to maximize retention and shares."
+ ],
+ "virality_estimate": "50,000 - 200,000 organic views on TikTok / Instagram Reels. Strong search intent and niche save rate, but animated faceless format limits 1M+ mass viral reach."
+}

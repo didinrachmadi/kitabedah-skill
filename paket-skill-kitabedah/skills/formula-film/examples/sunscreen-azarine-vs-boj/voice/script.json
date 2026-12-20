@@ -1,0 +1,95 @@
+{
+  "title": "Sunscreen 70 ribu vs hampir 200 ribu: isinya beda apa?",
+  "topic": "Two real sunscreens, labels torn off to show their ingredients stacked by estimated amount (from the label's descending order and the legal maximums in PerBPOM 25/2025; the film says the proportions are estimates). Azarine Hydrasoothe Sunscreen Gel SPF45 PA++++ (about Rp65-75k, 50 ml), newest list: water, glycerin and propanediol first (a water gel); three UV filters: ethylhexyl methoxycinnamate (EHMC, UVB), avobenzone (UVA) and octocrylene. Avobenzone breaks down in sunlight unless stabilised, and octocrylene is its classic stabiliser (Dutta and Wang 2018; Gonzalez 2007). Label tip: phenoxyethanol is capped at 1%, so everything listed after it is at most 1% (PerBPOM 18/2024 lets <1% ingredients go in any order). Beauty of Joseon Relief Sun SPF50+ PA++++ (about Rp165-190k online): four UV filters (DHHB, ethylhexyl triazone, MBBT, DBT per the brand's FAQ), no avobenzone; a light ester oil (dibutyl adipate) high on its list makes it a cream, not a gel. Any sunscreen wears off with sweat and rubbing: use enough and reapply every two hours. The last line loops into the first.",
+  "language": "Indonesian",
+  "languageCode": "id-ID",
+  "platform": "Indonesian TikTok and Instagram Reels",
+  "audience": "Indonesian women 18-30",
+  "persona": "a warm, smart friend who reads skincare labels",
+  "voicePersona": "a warm, smart Indonesian woman in her twenties who reads skincare labels for her friends; casual Jakarta tone, curious, a little playful, confident, never salesy and never like an advert or a news reader",
+  "voice": "Aoede",
+  "narrator": "One consistent narrator for the whole script: a warm, smart young Indonesian woman in her twenties who reads skincare labels for her friends, talking to camera on TikTok. Casual Jakarta tone, friendly, a little playful and curious, confident, never salesy. Keep exactly the same voice, pitch, energy and mic distance from the first line to the last. Short natural pauses between sentences.",
+  "vocabulary": [
+    "sunscreen",
+    "gliserin",
+    "propanediol",
+    "EHMC",
+    "avobenzone",
+    "octocrylene",
+    "phenoxyethanol",
+    "UVA",
+    "UVB"
+  ],
+  "aliases": {
+    "tujuh puluh": "70",
+    "dua ratus": "200",
+    "satu persen": "1%",
+    "uva": "UVA",
+    "uvb": "UVB",
+    "ehmc": "EHMC",
+    "gliserin": "glycerin"
+  },
+  "pauseMarkup": {},
+  "pauses": {
+    "sentence": 0.27,
+    "comma": 0.17,
+    "inner": 0.1,
+    "before": {},
+    "after": {},
+    "hold": {
+      "kupas": 0.85
+    }
+  },
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Sunscreen tujuh puluh ribu, sama yang hampir dua ratus ribu. Isinya beda apa? Kita kupas!",
+      "caption": "Sunscreen 70 ribu, sama yang hampir 200 ribu. Isinya beda apa? Kita kupas!"
+    },
+    {
+      "id": "b1",
+      "tts": "Yang tujuh puluh ribu: paling banyak air, terus gliserin sama propanediol. Makanya gel.",
+      "caption": "Yang 70 ribu: paling banyak air, terus glycerin sama propanediol. Makanya gel."
+    },
+    {
+      "id": "b2",
+      "tts": "Filternya tiga. EHMC buat UVB yang bikin gosong, avobenzone buat UVA yang bikin flek.",
+      "caption": "Filternya tiga. EHMC buat UVB yang bikin gosong, avobenzone buat UVA yang bikin flek."
+    },
+    {
+      "id": "b3",
+      "tts": "Avobenzone gampang rusak kena matahari, dan octocrylene ini penjaganya.",
+      "caption": "Avobenzone gampang rusak kena matahari, dan octocrylene ini penjaganya."
+    },
+    {
+      "id": "b4",
+      "tts": "Tips: semua yang ditulis setelah phenoxyethanol, kadarnya maksimal satu persen.",
+      "caption": "Tips: semua yang ditulis setelah phenoxyethanol, kadarnya maksimal 1%."
+    },
+    {
+      "id": "b5",
+      "tts": "Sekarang, yang hampir dua ratus ribu. Kupas!",
+      "caption": "Sekarang, yang hampir 200 ribu. Kupas!"
+    },
+    {
+      "id": "b6",
+      "tts": "Filternya empat, dan nggak ada avobenzone sama sekali.",
+      "caption": "Filternya empat, dan nggak ada avobenzone sama sekali."
+    },
+    {
+      "id": "b7",
+      "tts": "Dia pakai minyak ringan, makanya krim, bukan gel.",
+      "caption": "Dia pakai minyak ringan, makanya krim, bukan gel."
+    },
+    {
+      "id": "b8",
+      "tts": "Bedanya di filter sama tekstur. Tapi sunscreen apa pun luntur kena keringat: pakai cukup, ulang tiap dua jam.",
+      "caption": "Bedanya di filter sama tekstur. Tapi sunscreen apa pun luntur kena keringat: pakai cukup, ulang tiap dua jam."
+    },
+    {
+      "id": "b9",
+      "tts": "Jadi, kamu pilih yang mana?",
+      "caption": "Jadi, kamu pilih yang mana?"
+    }
+  ]
+}
